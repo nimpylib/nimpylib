@@ -27,4 +27,9 @@ jobs:
         proj-name: pylib
         deploy-dir: ${{ env.deploy-dir }}
         nimble-doc-cmd: |
+          nimble develop
+          echo ">>>"
+          cat nimble.paths
+          echo "<<<"
+          rm config.nims
           nimble testDoc --hints:off --warnings:off --index:on --project ${{ env.git-url-arg }} --outdir:${{ env.deploy-dir }} -d:homepage="${{ github.event.repository.homepage }}"
