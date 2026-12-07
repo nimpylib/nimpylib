@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>src/pylib/versionInfo</title>
+<title>pylib/versionInfo</title>
 
 <!-- Google fonts -->
 <link href='https://fonts.googleapis.com/css?family=Lato:400,600,900' rel='stylesheet' type='text/css'/>
@@ -16,65 +16,60 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.6">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.6"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
+    <input type="checkbox" id="nav-toggle" hidden>
+    <label for="nav-toggle" id="nav-burger">&#9776;</label>
+    <label for="nav-toggle" id="nav-overlay"></label>
     <div class="container">
-      <h1 class="title">src/pylib/versionInfo</h1>
+      <h1 class="title">pylib/versionInfo</h1>
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#7" id="57">Types</a></summary>
-    <ul class="simple simple-toc-section">
-      <li><a class="reference" href="#PyReleaseLevelEnum" title="PyReleaseLevelEnum {.pure.} = enum
-  alpha = 10, beta = 11, gamma = 12, final = 15">PyReleaseLevelEnum</a></li>
-
-    </ul>
-  </details>
-</li>
-<li>
   <details open>
     <summary><a class="reference reference-toplevel" href="#10" id="60">Consts</a></summary>
     <ul class="simple simple-toc-section">
       <li><a class="reference" href="#Major" title="Major = 0">Major</a></li>
 <li><a class="reference" href="#Minor" title="Minor = 9">Minor</a></li>
-<li><a class="reference" href="#Patch" title="Patch = 14">Patch</a></li>
-<li><a class="reference" href="#PyMajor" title="PyMajor {.intdefine.} = 3">PyMajor</a></li>
-<li><a class="reference" href="#PyMinor" title="PyMinor {.intdefine.} = 14">PyMinor</a></li>
-<li><a class="reference" href="#PyPatch" title="PyPatch {.intdefine.} = 0">PyPatch</a></li>
-<li><a class="reference" href="#PyReleaseLevel" title="PyReleaseLevel = PyReleaseLevelEnum.final">PyReleaseLevel</a></li>
-<li><a class="reference" href="#PySerial" title="PySerial = 0">PySerial</a></li>
+<li><a class="reference" href="#Patch" title="Patch = 16">Patch</a></li>
 <li><a class="reference" href="#ReleaseLevel" title="ReleaseLevel = &quot;alpha&quot;">ReleaseLevel</a></li>
 <li><a class="reference" href="#Serial" title="Serial = 0">Serial</a></li>
+<li><a class="reference" href="#Version" title="Version = &quot;0.9.16&quot;">Version</a></li>
 
     </ul>
   </details>
@@ -84,130 +79,59 @@
 
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
     <div id="tocRoot"></div>
     
     <p class="module-desc">to be imported by ./version</p>
-    <div class="section" id="7">
-  <h1><a class="toc-backref" href="#7">Types</a></h1>
-  <dl class="item">
-    <div id="PyReleaseLevelEnum">
-  <dt><pre><a href="versionInfo.html#PyReleaseLevelEnum"><span class="Identifier">PyReleaseLevelEnum</span></a> {.<span class="Identifier">pure</span>.} <span class="Other">=</span> <span class="Keyword">enum</span>
-  <span class="Identifier">alpha</span> <span class="Other">=</span> <span class="DecNumber">10</span><span class="Other">,</span> <span class="Identifier">beta</span> <span class="Other">=</span> <span class="DecNumber">11</span><span class="Other">,</span> <span class="Identifier">gamma</span> <span class="Other">=</span> <span class="DecNumber">12</span><span class="Other">,</span> <span class="Identifier">final</span> <span class="Other">=</span> <span class="DecNumber">15</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L5" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L5" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-  </dl>
-</div>
-<div class="section" id="10">
+    <div class="section" id="10">
   <h1><a class="toc-backref" href="#10">Consts</a></h1>
   <dl class="item">
     <div id="Major">
-  <dt><pre><a href="versionInfo.html#Major"><span class="Identifier">Major</span></a> <span class="Other">=</span> <span class="DecNumber">0</span></pre></dt>
+  <dt><pre><a href="#Major"><span class="Identifier">Major</span></a> <span class="Other">=</span> <span class="DecNumber">0</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L12" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L12" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="Minor">
-  <dt><pre><a href="versionInfo.html#Minor"><span class="Identifier">Minor</span></a> <span class="Other">=</span> <span class="DecNumber">9</span></pre></dt>
+  <dt><pre><a href="#Minor"><span class="Identifier">Minor</span></a> <span class="Other">=</span> <span class="DecNumber">9</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L13" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L13" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="Patch">
-  <dt><pre><a href="versionInfo.html#Patch"><span class="Identifier">Patch</span></a> <span class="Other">=</span> <span class="DecNumber">14</span></pre></dt>
+  <dt><pre><a href="#Patch"><span class="Identifier">Patch</span></a> <span class="Other">=</span> <span class="DecNumber">16</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L14" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L14" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="PyMajor">
-  <dt><pre><a href="versionInfo.html#PyMajor"><span class="Identifier">PyMajor</span></a> {.<span class="Identifier">intdefine</span>.} <span class="Other">=</span> <span class="DecNumber">3</span></pre></dt>
-  <dd>
     
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L19" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L19" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="PyMinor">
-  <dt><pre><a href="versionInfo.html#PyMinor"><span class="Identifier">PyMinor</span></a> {.<span class="Identifier">intdefine</span>.} <span class="Other">=</span> <span class="DecNumber">14</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L20" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L20" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="PyPatch">
-  <dt><pre><a href="versionInfo.html#PyPatch"><span class="Identifier">PyPatch</span></a> {.<span class="Identifier">intdefine</span>.} <span class="Other">=</span> <span class="DecNumber">0</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L21" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L21" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="PyReleaseLevel">
-  <dt><pre><a href="versionInfo.html#PyReleaseLevel"><span class="Identifier">PyReleaseLevel</span></a> <span class="Other">=</span> <span class="DecNumber">PyReleaseLevelEnum.final</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L22" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L22" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="PySerial">
-  <dt><pre><a href="versionInfo.html#PySerial"><span class="Identifier">PySerial</span></a> <span class="Other">=</span> <span class="DecNumber">0</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L23" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L23" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 <div id="ReleaseLevel">
-  <dt><pre><a href="versionInfo.html#ReleaseLevel"><span class="Identifier">ReleaseLevel</span></a> <span class="Other">=</span> <span class="StringLit">&quot;alpha&quot;</span></pre></dt>
+  <dt><pre><a href="#ReleaseLevel"><span class="Identifier">ReleaseLevel</span></a> <span class="Other">=</span> <span class="StringLit">&quot;alpha&quot;</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L16" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L16" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="Serial">
-  <dt><pre><a href="versionInfo.html#Serial"><span class="Identifier">Serial</span></a> <span class="Other">=</span> <span class="DecNumber">0</span></pre></dt>
+  <dt><pre><a href="#Serial"><span class="Identifier">Serial</span></a> <span class="Other">=</span> <span class="DecNumber">0</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/versionInfo.nim#L17" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/versionInfo.nim#L17" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
+  </dd>
+</div>
+<div id="Version">
+  <dt><pre><a href="#Version"><span class="Identifier">Version</span></a> <span class="Other">=</span> <span class="StringLit">&quot;0.9.16&quot;</span></pre></dt>
+  <dd>
+    
+    
+    
   </dd>
 </div>
 
@@ -220,7 +144,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2025-12-18 11:47:00 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-07 17:33:42 UTC</small>
       </div>
     </div>
   </div>

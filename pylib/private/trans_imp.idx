@@ -1,2 +1,1 @@
-nimTitle	trans_imp	pylib/private/trans_imp.html	module src/pylib/private/trans_imp		0
-nim	impExp	pylib/private/trans_imp.html#impExp.m,,varargs[untyped]	macro impExp(pre; mods: varargs[untyped])		4
+nimTitle	trans_imp	pylib/private/trans_imp.html	module pylib/private/trans_imp		0

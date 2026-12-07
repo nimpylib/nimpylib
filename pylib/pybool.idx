@@ -1,33 +1,4 @@
-nimTitle	pybool	pylib/pybool.html	module src/pylib/pybool		0
-nim	PyBool	pylib/pybool.html#PyBool	type PyBool		7
-nim	True	pylib/pybool.html#True	const True		10
-nim	False	pylib/pybool.html#False	const False		11
-nim	`==`	pylib/pybool.html#==,,	proc `==`(self: PyBool; opyb: PyBool): PyBool		15
-nim	`==`	pylib/pybool.html#==,,bool	proc `==`(self: PyBool; b: bool): PyBool		16
-nim	`==`	pylib/pybool.html#==,bool,	proc `==`(b: bool; self: PyBool): PyBool		18
-nim	`is`	pylib/pybool.html#is,,	proc `is`(self: PyBool; opyb: PyBool): PyBool		19
-nim	`xor`	pylib/pybool.html#xor,,	proc `xor`(self: PyBool; opyb: PyBool): PyBool		20
-nim	`not`	pylib/pybool.html#not	proc `not`(self: PyBool): PyBool		21
-nim	`and`	pylib/pybool.html#and,,	proc `and`(self: PyBool; opyb: PyBool): PyBool		15
-nim	`and`	pylib/pybool.html#and,,bool	proc `and`(self: PyBool; b: bool): PyBool		16
-nim	`and`	pylib/pybool.html#and,bool,	proc `and`(b: bool; self: PyBool): PyBool		22
-nim	`or`	pylib/pybool.html#or,,	proc `or`(self: PyBool; opyb: PyBool): PyBool		15
-nim	`or`	pylib/pybool.html#or,,bool	proc `or`(self: PyBool; b: bool): PyBool		16
-nim	`or`	pylib/pybool.html#or,bool,	proc `or`(b: bool; self: PyBool): PyBool		23
-nim	repr	pylib/pybool.html#repr	proc repr(self: PyBool): string		25
-nim	`$`	pylib/pybool.html#$	proc `$`(self: PyBool): string		30
-nim	toBool	pylib/pybool.html#toBool.t,T	template toBool[T](arg: T): bool		62
-nim	toNimBool	pylib/pybool.html#toNimBool.c	converter toNimBool(self: PyBool): bool		92
-nim	pybool	pylib/pybool.html#pybool.c,bool	converter pybool(x: bool): PyBool		93
-nim	pybool	pylib/pybool.html#pybool.c,T	converter pybool[T](x: T): PyBool		94
-nim	`not`	pylib/pybool.html#not,T	proc `not`[T](nself: T): PyBool		104
-nim	`and`	pylib/pybool.html#and,T,T	proc `and`[T](nself, npyb: T): T		105
-nim	`or`	pylib/pybool.html#or,T,T	proc `or`[T](nself, npyb: T): T		107
-nim	bool	pylib/pybool.html#bool,T	proc bool[T](arg: T): PyBool		110
-nim	all	pylib/pybool.html#all,Iterable[T]	proc all[T](iter: Iterable[T]): PyBool		112
-nim	any	pylib/pybool.html#any,Iterable[T]	proc any[T](iter: Iterable[T]): PyBool		119
-nimgrp	==	pylib/pybool.html#==-procs-all	proc		18
-nimgrp	and	pylib/pybool.html#and-procs-all	proc		22
-nimgrp	not	pylib/pybool.html#not-procs-all	proc		21
-nimgrp	or	pylib/pybool.html#or-procs-all	proc		23
-nimgrp	pybool	pylib/pybool.html#pybool-converters-all	converter		93
+nimTitle	pybool	pylib/pybool.html	module pylib/pybool		0
+nim	bool	pylib/pybool.html#bool,T	proc bool[T](arg: T): PyBool		6
+nim	all	pylib/pybool.html#all,Iterable[T]	proc all[T](iter: Iterable[T]): PyBool		8
+nim	any	pylib/pybool.html#any,Iterable[T]	proc any[T](iter: Iterable[T]): PyBool		15

@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>src/pylib/pyerrors</title>
+<title>pylib/pyerrors</title>
 
 <!-- Google fonts -->
 <link href='https://fonts.googleapis.com/css?family=Lato:400,600,900' rel='stylesheet' type='text/css'/>
@@ -16,55 +16,59 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.6">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.6"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
+    <input type="checkbox" id="nav-toggle" hidden>
+    <label for="nav-toggle" id="nav-burger">&#9776;</label>
+    <label for="nav-toggle" id="nav-overlay"></label>
     <div class="container">
-      <h1 class="title">src/pylib/pyerrors</h1>
+      <h1 class="title">pylib/pyerrors</h1>
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
   <a class="reference reference-toplevel" href="#6" id="56">Imports</a>
-</li>
-<li>
-  <a class="reference reference-toplevel" href="#19" id="69">Exports</a>
 </li>
 
 </ul>
 
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
     <div id="tocRoot"></div>
     
     <p class="module-desc"></p>
@@ -74,12 +78,6 @@
     <a class="reference external" href="private/trans_imp.html">private/trans_imp</a>, <a class="reference external" href="pyerrors/oserr.html">pyerrors/oserr</a>, <a class="reference external" href="pyerrors/simperr.html">pyerrors/simperr</a>, <a class="reference external" href="pyerrors/rterr.html">pyerrors/rterr</a>, <a class="reference external" href="pyerrors/signals.html">pyerrors/signals</a>, <a class="reference external" href="pyerrors/aritherr.html">pyerrors/aritherr</a>, <a class="reference external" href="pyerrors/unicode_err.html">pyerrors/unicode_err</a>
   </dl>
 </div>
-<div class="section" id="19">
-  <h1><a class="toc-backref" href="#19">Exports</a></h1>
-  <dl class="item">
-    <a href="pyerrors/oserr.html#osErrorMsgWithPath.t,PathLike,OSErrorCode,"><span class="Identifier">osErrorMsgWithPath</span></a>, <a href="pyerrors/oserr.html#raiseExcWithPath2,PathLike,PathLike"><span class="Identifier">raiseExcWithPath2</span></a>, <a href="pyerrors/oserr/types.html#ConnectionError"><span class="Identifier">ConnectionError</span></a>, <a href="pyerrors/oserr/types.html#ConnectionResetError"><span class="Identifier">ConnectionResetError</span></a>, <a href="pyerrors/oserr/init.html#PyOSError,cint,string,string,cint,string"><span class="Identifier">PyOSError</span></a>, <a href="pyerrors/oserr/init.html#newBlockingIOError,cint,string,int,cint,string"><span class="Identifier">newBlockingIOError</span></a>, <a href="pyerrors/oserr.html#raiseErrnoWithPath,PathLike[T]"><span class="Identifier">raiseErrnoWithPath</span></a>, <a href="pyerrors/oserr/types.html#InterruptedError"><span class="Identifier">InterruptedError</span></a>, <a href="pyerrors/oserr/oserror_str.html#$,ref.PyOSError"><span class="Identifier">$</span></a>, <a href="pyerrors/oserr/types.html#NotADirectoryError"><span class="Identifier">NotADirectoryError</span></a>, <a href="pyerrors/oserr.html#errnoMsg,cint"><span class="Identifier">errnoMsg</span></a>, <a href="pyerrors/oserr/types.html#BrokenPipeError"><span class="Identifier">BrokenPipeError</span></a>, <a href="pyerrors/oserr/types.html#TimeoutError"><span class="Identifier">TimeoutError</span></a>, <a href="pyerrors/oserr.html#raiseExcWithPath,PathLike,OSErrorCode"><span class="Identifier">raiseExcWithPath</span></a>, <a href="pyerrors/oserr.html#osErrorMsgWithPath.t,PathLike,OSErrorCode"><span class="Identifier">osErrorMsgWithPath</span></a>, <a href="pyerrors/oserr.html#raiseErrno"><span class="Identifier">raiseErrno</span></a>, <a href="pyerrors/oserr.html#tryOsOp.t,bool,"><span class="Identifier">tryOsOp</span></a>, <a href="pyerrors/oserr/types.html#ProcessLookupError"><span class="Identifier">ProcessLookupError</span></a>, <a href="pyerrors/oserr/types.html#IsADirectoryError"><span class="Identifier">IsADirectoryError</span></a>, <a href="pyerrors/oserr.html#raiseExcWithPath,PathLike"><span class="Identifier">raiseExcWithPath</span></a>, <a href="pyerrors/oserr.html#tryOsOp.t,PathLike,bool,"><span class="Identifier">tryOsOp</span></a>, <a href="pyerrors/oserr.html#tryOsOp.t,PathLike,"><span class="Identifier">tryOsOp</span></a>, <a href="pyerrors/oserr/types.html#BlockingIOError"><span class="Identifier">BlockingIOError</span></a>, <a href="pyerrors/oserr/oserror_decl.html#PyOSError"><span class="Identifier">PyOSError</span></a>, <a href="pyerrors/oserr/types.html#ConnectionAbortedError"><span class="Identifier">ConnectionAbortedError</span></a>, <a href="pyerrors/oserr/types.html#ConnectionRefusedError"><span class="Identifier">ConnectionRefusedError</span></a>, <a href="pyerrors/oserr/types.html#FileNotFoundError"><span class="Identifier">FileNotFoundError</span></a>, <a href="pyerrors/oserr/init.html#BlockingIOError,string"><span class="Identifier">BlockingIOError</span></a>, <a href="pyerrors/oserr/types.html#ChildProcessError"><span class="Identifier">ChildProcessError</span></a>, <a href="pyerrors/oserr/init.html#BlockingIOError,cint,string,int,cint,string"><span class="Identifier">BlockingIOError</span></a>, <a href="pyerrors/oserr.html#noWeirdTarget.t"><span class="Identifier">noWeirdTarget</span></a>, <a href="pyerrors/oserr/init.html#PyOSError,string"><span class="Identifier">PyOSError</span></a>, <a href="pyerrors/oserr/init.html#newPyOSError,cint,string,string,cint,string"><span class="Identifier">newPyOSError</span></a>, <a href="pyerrors/oserr.html#raiseExcWithPath,PathLike,typedesc,OSErrorCode,proc"><span class="Identifier">raiseExcWithPath</span></a>, <a href="pyerrors/oserr/init.html#newPyOSError,string"><span class="Identifier">newPyOSError</span></a>, <a href="pyerrors/oserr/types.html#PermissionError"><span class="Identifier">PermissionError</span></a>, <a href="pyerrors/oserr.html#raiseErrnoT"><span class="Identifier">raiseErrnoT</span></a>, <a href="pyerrors/oserr/types.html#FileExistsError"><span class="Identifier">FileExistsError</span></a>, <a href="pyerrors/oserr.html#tryOsOp.t,PathLike,PathLike,"><span class="Identifier">tryOsOp</span></a>, <a href="pyerrors/oserr/init.html#newBlockingIOError,string"><span class="Identifier">newBlockingIOError</span></a>, <a href="pyerrors/oserr.html#raiseExcWithPath,PathLike,typedesc,OSErrorCode,string"><span class="Identifier">raiseExcWithPath</span></a>, <a href="pyerrors/simperr.html#AttributeError"><span class="Identifier">AttributeError</span></a>, <a href="pyerrors/simperr.html#TypeError"><span class="Identifier">TypeError</span></a>, <a href="pyerrors/simperr.html#SystemExit"><span class="Identifier">SystemExit</span></a>, <a href="pyerrors/simperr.html#NameError"><span class="Identifier">NameError</span></a>, <a href="pyerrors/rterr.html#NotImplementedError"><span class="Identifier">NotImplementedError</span></a>, <a href="pyerrors/rterr.html#RuntimeError"><span class="Identifier">RuntimeError</span></a>, <a href="pyerrors/rterr.html#KeyboardInterrupt"><span class="Identifier">KeyboardInterrupt</span></a>, <a href="pyerrors/signals.html#$,StopIteration"><span class="Identifier">$</span></a>, <a href="pyerrors/signals.html#$,StopIterationT"><span class="Identifier">$</span></a>, <a href="pyerrors/signals.html#GeneratorExit"><span class="Identifier">GeneratorExit</span></a>, <a href="pyerrors/signals.html#newStopIteration,T"><span class="Identifier">newStopIteration</span></a>, <a href="pyerrors/signals.html#newStopIteration"><span class="Identifier">newStopIteration</span></a>, <a href="pyerrors/signals.html#StopAsyncIteration"><span class="Identifier">StopAsyncIteration</span></a>, <a href="pyerrors/signals.html#msg,StopIteration"><span class="Identifier">msg</span></a>, <a href="pyerrors/signals.html#StopIterationT"><span class="Identifier">StopIterationT</span></a>, <a href="pyerrors/signals.html#StopIteration"><span class="Identifier">StopIteration</span></a>, <a href="pyerrors/signals.html#msg,StopIterationT"><span class="Identifier">msg</span></a>, <a href="pyerrors/aritherr.html#ArithmeticError"><span class="Identifier">ArithmeticError</span></a>, <a href="pyerrors/aritherr.html#ZeroDivisionError"><span class="Identifier">ZeroDivisionError</span></a>, <a href="pyerrors/unicode_err.html#newUnicodeDecodeError,string,char,int,int,string"><span class="Identifier">newUnicodeDecodeError</span></a>, <a href="pyerrors/unicode_err.html#newUnicodeDecodeError,string,string,int,int,string"><span class="Identifier">newUnicodeDecodeError</span></a>, <a href="pyerrors/unicode_err.html#UnicodeDecodeError"><span class="Identifier">UnicodeDecodeError</span></a>, <a href="pyerrors/unicode_err.html#UnicodeError"><span class="Identifier">UnicodeError</span></a>
-  </dl>
-</div>
 
   </div>
 </div>
@@ -87,7 +85,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2025-12-18 11:47:15 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-07 17:33:43 UTC</small>
       </div>
     </div>
   </div>

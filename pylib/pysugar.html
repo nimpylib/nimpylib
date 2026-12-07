@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>src/pylib/pysugar</title>
+<title>pylib/pysugar</title>
 
 <!-- Google fonts -->
 <link href='https://fonts.googleapis.com/css?family=Lato:400,600,900' rel='stylesheet' type='text/css'/>
@@ -16,184 +16,64 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.6">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.6"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
+    <input type="checkbox" id="nav-toggle" hidden>
+    <label for="nav-toggle" id="nav-burger">&#9776;</label>
+    <label for="nav-toggle" id="nav-overlay"></label>
     <div class="container">
-      <h1 class="title">src/pylib/pysugar</h1>
+      <h1 class="title">pylib/pysugar</h1>
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
-    <ul class="simple simple-toc" id="toc-list">
-  <li>
-  <a class="reference reference-toplevel" href="#6" id="56">Imports</a>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#17" id="67">Macros</a></summary>
-    <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">del
-  <li><a class="reference" href="#del.m%2Cuntyped" title="del(seqIdx: untyped)">del(seqIdx: untyped)</a></li>
-
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
 </ul>
 
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#18" id="68">Templates</a></summary>
-    <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">:=
-  <li><a class="reference" href="#%3A%3D.t%2C%2CT" title="`:=`[T](name; value: T): T">`:=`[T](name; value: T): T</a></li>
+</div>
 
-</ul>
-<ul class="simple nested-toc-section">lambda
-  <li><a class="reference" href="#lambda.t%2Cuntyped" title="lambda(code: untyped): untyped">lambda(code: untyped): untyped</a></li>
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
 
-</ul>
-<ul class="simple nested-toc-section">pass
-  <li><a class="reference" href="#pass.t" title="pass()">pass()</a></li>
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
 
-</ul>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <a class="reference reference-toplevel" href="#19" id="69">Exports</a>
-</li>
-
-</ul>
-
+    
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pysugar.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pysugar.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
     <div id="tocRoot"></div>
     
     <p class="module-desc"></p>
-    <div class="section" id="6">
-  <h1><a class="toc-backref" href="#6">Imports</a></h1>
-  <dl class="item">
-    <a class="reference external" href="pysugar/pywith.html">pysugar/pywith</a>, <a class="reference external" href="pysugar/tonim.html">pysugar/tonim</a>, <a class="reference external" href="pysugar/class.html">pysugar/class</a>, <a class="reference external" href="pysugar/pydef.html">pysugar/pydef</a>, <a class="reference external" href="pysugar/unpack.html">pysugar/unpack</a>
-  </dl>
-</div>
-<div class="section" id="17">
-  <h1><a class="toc-backref" href="#17">Macros</a></h1>
-  <dl class="item">
-    <div id="del-macros-all">
-  <div id="del.m,untyped">
-  <dt><pre><span class="Keyword">macro</span> <a href="#del.m%2Cuntyped"><span class="Identifier">del</span></a><span class="Other">(</span><span class="Identifier">seqIdx</span><span class="Other">:</span> <span class="Identifier">untyped</span><span class="Other">)</span></pre></dt>
-  <dd>
     
-    <ul class="simple"><li><tt class="docutils literal"><span class="pre"><span class="Identifier">del</span> <span class="Identifier">ls</span><span class="Punctuation">[</span><span class="Identifier">idx</span><span class="Punctuation">]</span></span></tt> -&gt; <tt class="docutils literal"><span class="pre"><span class="Identifier">delitem</span><span class="Punctuation">(</span><span class="Identifier">ls</span><span class="Punctuation">,</span> <span class="Identifier">idx</span><span class="Punctuation">)</span></span></tt>;</li>
-<li><tt class="docutils literal"><span class="pre"><span class="Identifier">del</span> <span class="Identifier">obj</span><span class="Operator">.</span><span class="Identifier">attr</span></span></tt> -&gt; compilation-error. Nim is static-typed,</li>
-</ul>
-<p>dynamically deleting object's attributes is not allowed.</p>
-<ul class="simple"><li><tt class="docutils literal"><span class="pre"><span class="Identifier">del</span> <span class="Identifier">ls</span><span class="Punctuation">[</span><span class="DecNumber">1</span><span class="Punctuation">:</span><span class="DecNumber">3</span><span class="Punctuation">]</span></span></tt> (only supported in <tt class="docutils literal"><span class="pre"><span class="Identifier">def</span></span></tt> body)</li>
-<li>see <a class="reference external" href=" https://github.com/nimpylib/pylib/blob/master/doc%2FmustRewriteExtern%2FgetsetitemSliceLit.md">list of unsupported notations</a></li>
-</ul>
-<p>for more details.</p>
-<div class="admonition admonition-info"><span class="admonition-info-text"><b>Note:</b></span>
-Nim's <tt class="docutils literal"><span class="pre"><span class="Identifier">del</span><span class="Punctuation">(</span><span class="Identifier">seq</span><span class="Punctuation">,</span> <span class="Identifier">idx</span><span class="Punctuation">)</span></span></tt> is an O(1) operation, which moves the last element to <tt class="docutils literal"><span class="pre"><span class="Identifier">idx</span></span></tt></div>
-
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pysugar.nim#L31" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pysugar.nim#L31" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-
-  </dl>
-</div>
-<div class="section" id="18">
-  <h1><a class="toc-backref" href="#18">Templates</a></h1>
-  <dl class="item">
-    <div id=":=-templates-all">
-  <div id=":=.t,,T">
-  <dt><pre><span class="Keyword">template</span> <a href="#%3A%3D.t%2C%2CT"><span class="Identifier">`:=`</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">name</span><span class="Other">;</span> <span class="Identifier">value</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">T</span></pre></dt>
-  <dd>
-    
-    Mimic Pythons Operator.
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pysugar.nim#L24" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pysugar.nim#L24" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="lambda-templates-all">
-  <div id="lambda.t,untyped">
-  <dt><pre><span class="Keyword">template</span> <a href="#lambda.t%2Cuntyped"><span class="Identifier">lambda</span></a><span class="Other">(</span><span class="Identifier">code</span><span class="Other">:</span> <span class="Identifier">untyped</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">untyped</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pysugar.nim#L21" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pysugar.nim#L21" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="pass-templates-all">
-  <div id="pass.t">
-  <dt><pre><span class="Keyword">template</span> <a href="#pass.t"><span class="Identifier">pass</span></a><span class="Other">(</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pysugar.nim#L19" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pysugar.nim#L19" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-
-  </dl>
-</div>
-<div class="section" id="19">
-  <h1><a class="toc-backref" href="#19">Exports</a></h1>
-  <dl class="item">
-    <a href="pysugar/pywith.html#with.m,varargs[untyped]"><span class="Identifier">with</span></a>, <a href="pysugar/tonim.html#tonim.m"><span class="Identifier">tonim</span></a>, <a href="pysugar/stmt/class.html#init_subclass,typedesc[T]"><span class="Identifier">init_subclass</span></a>, <a href="pysugar/class.html#class.t,,"><span class="Identifier">class</span></a>, <a href="pysugar/stmt/class.html#new.t,typedesc[R],typedesc[T],varargs[untyped]"><span class="Identifier">new</span></a>, <a href="pysugar/pydef.html#async.m,,"><span class="Identifier">async</span></a>, <a href="pysugar/pydef.html#def.m,,"><span class="Identifier">def</span></a>, <a href="pysugar/pydef.html#define.m,,"><span class="Identifier">define</span></a>, <a href="pysugar/parserWithCfg.html#PySignatureSupportGenerics"><span class="Identifier">PySignatureSupportGenerics</span></a>, <a href="pysugar/unpack.html#unpack.m,untyped,varargs[untyped]"><span class="Identifier">unpack</span></a>, <a href="pysugar/unpack.html#unpackValues.m,untyped,"><span class="Identifier">unpackValues</span></a>
-  </dl>
-</div>
-
   </div>
 </div>
 
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2025-12-18 11:47:54 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-07 17:33:43 UTC</small>
       </div>
     </div>
   </div>

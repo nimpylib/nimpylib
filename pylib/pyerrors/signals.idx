@@ -1,14 +1,1 @@
-nimTitle	signals	pylib/pyerrors/signals.html	module src/pylib/pyerrors/signals		0
-nim	StopIterationT	pylib/pyerrors/signals.html#StopIterationT	object StopIterationT		5
-nim	StopIteration	pylib/pyerrors/signals.html#StopIteration	type StopIteration		9
-nim	StopAsyncIteration	pylib/pyerrors/signals.html#StopAsyncIteration	object StopAsyncIteration		12
-nim	GeneratorExit	pylib/pyerrors/signals.html#GeneratorExit	object GeneratorExit		13
-nim	newStopIteration	pylib/pyerrors/signals.html#newStopIteration	proc newStopIteration(): ref StopIteration		15
-nim	newStopIteration	pylib/pyerrors/signals.html#newStopIteration,T	proc newStopIteration[T](value: T): ref StopIterationT[T]		16
-nim	`$`	pylib/pyerrors/signals.html#$,StopIteration	proc `$`(self: StopIteration): string		20
-nim	`$`	pylib/pyerrors/signals.html#$,StopIterationT	proc `$`(self: StopIterationT): string		21
-nim	msg	pylib/pyerrors/signals.html#msg,StopIteration	proc msg(self: StopIteration): string		23
-nim	msg	pylib/pyerrors/signals.html#msg,StopIterationT	proc msg(self: StopIterationT): string		24
-nimgrp	msg	pylib/pyerrors/signals.html#msg-procs-all	proc		23
-nimgrp	$	pylib/pyerrors/signals.html#$-procs-all	proc		20
-nimgrp	newstopiteration	pylib/pyerrors/signals.html#newStopIteration-procs-all	proc		15
+nimTitle	signals	pylib/pyerrors/signals.html	module pylib/pyerrors/signals		0

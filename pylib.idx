@@ -1,5 +1,7 @@
-nimTitle	pylib	pylib.html	module src/pylib		0
-nim	timeit	pylib.html#timeit.t,int,untyped	template timeit(repetitions: int; statements: untyped): untyped		55
+nimTitle	pylib	pylib.html	module pylib		0
+nim	timeit	pylib.html#timeit.t,int,untyped	template timeit(repetitions: int; statements: untyped): untyped		57
 heading	Nim Pylib	pylib.html#nim-pylib	 Nim Pylib		0
 heading	import pylib	pylib.html#nim-pylib-import-pylib	  import pylib		0
 heading	import Python-like stdlib	pylib.html#nim-pylib-import-pythonminuslike-stdlib	  import Python-like stdlib		0
+heading	Appendix: Cheatsheet for rough alternative between Nim and Python	pylib.html#import-pythonminuslike-stdlib-appendixcolon-cheatsheet-for-rough-alternative-between-nim-and-python	   Appendix: Cheatsheet for rough alternative between Nim and Python		0
+heading	Deprecated stdlib import notations	pylib.html#import-pythonminuslike-stdlib-deprecated-stdlib-import-notations	   Deprecated stdlib import notations		0

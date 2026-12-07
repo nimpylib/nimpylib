@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>src/pylib/pyerrors/oserr</title>
+<title>pylib/pyerrors/oserr</title>
 
 <!-- Google fonts -->
 <link href='https://fonts.googleapis.com/css?family=Lato:400,600,900' rel='stylesheet' type='text/css'/>
@@ -16,335 +16,66 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../../nimdoc.out.css?v=2.2.6">
+<link rel="stylesheet" type="text/css" href="../../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../../dochack.js?v=2.2.6"></script>
+<script type="text/javascript" src="../../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
+    <input type="checkbox" id="nav-toggle" hidden>
+    <label for="nav-toggle" id="nav-burger">&#9776;</label>
+    <label for="nav-toggle" id="nav-overlay"></label>
     <div class="container">
-      <h1 class="title">src/pylib/pyerrors/oserr</h1>
+      <h1 class="title">pylib/pyerrors/oserr</h1>
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
   <a class="reference reference-toplevel" href="#6" id="56">Imports</a>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#12" id="62">Procs</a></summary>
-    <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">errnoMsg
-  <li><a class="reference" href="#errnoMsg%2Ccint" title="errnoMsg(errno: cint): string">errnoMsg(errno: cint): string</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">raiseErrno
-  <li><a class="reference" href="#raiseErrno" title="raiseErrno(errno = getErrno())">raiseErrno(errno = getErrno())</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">raiseErrnoT
-  <li><a class="reference" href="#raiseErrnoT" title="raiseErrnoT[T: PyOSError](errno = getErrno())">raiseErrnoT[T: PyOSError](errno = getErrno())</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">raiseErrnoWithPath
-  <li><a class="reference" href="#raiseErrnoWithPath%2CPathLike%5BT%5D" title="raiseErrnoWithPath[T](p: PathLike[T]; errno = getErrno())">raiseErrnoWithPath[T](p: PathLike[T]; errno = getErrno())</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">raiseExcWithPath
-  <li><a class="reference" href="#raiseExcWithPath%2CPathLike%2Ctypedesc%2COSErrorCode%2Cstring" title="raiseExcWithPath(fp: PathLike; exc: typedesc; err: OSErrorCode;
-                 additionalInfo: string)">raiseExcWithPath(fp: PathLike; exc: typedesc; err: OSErrorCode;
-                 additionalInfo: string)</a></li>
-<li><a class="reference" href="#raiseExcWithPath%2CPathLike%2Ctypedesc%2COSErrorCode%2Cproc" title="raiseExcWithPath(fp: PathLike; exc: typedesc; err: OSErrorCode;
-                 osErrorMsgCb: proc = osErrorMsg)">raiseExcWithPath(fp: PathLike; exc: typedesc; err: OSErrorCode;
-                 osErrorMsgCb: proc = osErrorMsg)</a></li>
-<li><a class="reference" href="#raiseExcWithPath%2CPathLike" title="raiseExcWithPath(p: PathLike)">raiseExcWithPath(p: PathLike)</a></li>
-<li><a class="reference" href="#raiseExcWithPath%2CPathLike%2COSErrorCode" title="raiseExcWithPath(p: PathLike; errCode: OSErrorCode)">raiseExcWithPath(p: PathLike; errCode: OSErrorCode)</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">raiseExcWithPath2
-  <li><a class="reference" href="#raiseExcWithPath2%2CPathLike%2CPathLike" title="raiseExcWithPath2(src, dst: PathLike)">raiseExcWithPath2(src, dst: PathLike)</a></li>
-
-</ul>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#18" id="68">Templates</a></summary>
-    <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">noWeirdTarget
-  <li><a class="reference" href="#noWeirdTarget.t" title="noWeirdTarget(def)">noWeirdTarget(def)</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">osErrorMsgWithPath
-  <li><a class="reference" href="#osErrorMsgWithPath.t%2CPathLike%2COSErrorCode" title="osErrorMsgWithPath(fp: PathLike; err: OSErrorCode): string">osErrorMsgWithPath(fp: PathLike; err: OSErrorCode): string</a></li>
-<li><a class="reference" href="#osErrorMsgWithPath.t%2CPathLike%2COSErrorCode%2C" title="osErrorMsgWithPath(fp: PathLike; err: OSErrorCode; osErrorMsgCb): string">osErrorMsgWithPath(fp: PathLike; err: OSErrorCode; osErrorMsgCb): string</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">tryOsOp
-  <li><a class="reference" href="#tryOsOp.t%2CPathLike%2CPathLike%2C" title="tryOsOp(p1, p2: PathLike; body)">tryOsOp(p1, p2: PathLike; body)</a></li>
-<li><a class="reference" href="#tryOsOp.t%2CPathLike%2C" title="tryOsOp(p: PathLike; body)">tryOsOp(p: PathLike; body)</a></li>
-<li><a class="reference" href="#tryOsOp.t%2CPathLike%2Cbool%2C" title="tryOsOp(p: PathLike; raiseCond: bool; body)">tryOsOp(p: PathLike; raiseCond: bool; body)</a></li>
-<li><a class="reference" href="#tryOsOp.t%2Cbool%2C" title="tryOsOp(raiseCond: bool; body)">tryOsOp(raiseCond: bool; body)</a></li>
-
-</ul>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <a class="reference reference-toplevel" href="#19" id="69">Exports</a>
 </li>
 
 </ul>
 
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
     <div id="tocRoot"></div>
     
-    <p class="module-desc"><p>See CPython's Objects/exceptions.c</p>
-<p><tt class="docutils literal"><span class="pre"><span class="Identifier">OSError_new</span></span></tt>(a.k.a. <tt class="docutils literal"><span class="pre"><span class="Identifier">OSError</span><span class="Operator">.</span><span class="Identifier">__new__</span></span></tt>) will returns a subclass of OSError, via lookup in <tt class="docutils literal"><span class="pre"><span class="Identifier">state</span><span class="Operator">-&gt;</span><span class="Identifier">errnomap</span></span></tt>, which is initialized by <tt class="docutils literal"><span class="pre"><span class="Identifier">_PyExc_InitState</span></span></tt>,</p>
-<p>where key-value pairs are inserted via <tt class="docutils literal"><span class="pre"><span class="Identifier">ADD_ERRNO</span></span></tt> macro. </p>
-</p>
+    <p class="module-desc"></p>
     <div class="section" id="6">
   <h1><a class="toc-backref" href="#6">Imports</a></h1>
   <dl class="item">
-    <a class="reference external" href="../io_abc.html">../io_abc</a>, <a class="reference external" href="../private/backendMark.html">../private/backendMark</a>, <a class="reference external" href="../Lib/errno_impl/errnoUtils.html">../Lib/errno_impl/errnoUtils</a>, <a class="reference external" href="oserr/types.html">oserr/types</a>, <a class="reference external" href="oserr/errmap.html">oserr/errmap</a>, <a class="reference external" href="oserr/oserror_new.html">oserr/oserror_new</a>, <a class="reference external" href="oserr/init.html">oserr/init</a>, <a class="reference external" href="oserr/oserror_str.html">oserr/oserror_str</a>
-  </dl>
-</div>
-<div class="section" id="12">
-  <h1><a class="toc-backref" href="#12">Procs</a></h1>
-  <dl class="item">
-    <div id="errnoMsg-procs-all">
-  <div id="errnoMsg,cint">
-  <dt><pre><span class="Keyword">func</span> <a href="#errnoMsg%2Ccint"><span class="Identifier">errnoMsg</span></a><span class="Other">(</span><span class="Identifier">errno</span><span class="Other">:</span> <span class="Identifier">cint</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L122" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L122" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="raiseErrno-procs-all">
-  <div id="raiseErrno">
-  <dt><pre><span class="Keyword">proc</span> <a href="#raiseErrno"><span class="Identifier">raiseErrno</span></a><span class="Other">(</span><span class="Identifier">errno</span> <span class="Other">=</span> <span class="Identifier">getErrno</span><span class="Other">(</span><span class="Other">)</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">PyOSError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    may raise subclass of OSError
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L132" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L132" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="raiseErrnoT-procs-all">
-  <div id="raiseErrnoT">
-  <dt><pre><span class="Keyword">proc</span> <a href="#raiseErrnoT"><span class="Identifier">raiseErrnoT</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">:</span> <a href="oserr/oserror_decl.html#PyOSError"><span class="Identifier">PyOSError</span></a><span class="Other">]</span><span class="Other">(</span><span class="Identifier">errno</span> <span class="Other">=</span> <span class="Identifier">getErrno</span><span class="Other">(</span><span class="Other">)</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L136" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L136" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="raiseErrnoWithPath-procs-all">
-  <div id="raiseErrnoWithPath,PathLike[T]">
-  <dt><pre><span class="Keyword">proc</span> <a href="#raiseErrnoWithPath%2CPathLike%5BT%5D"><span class="Identifier">raiseErrnoWithPath</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">p</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">;</span> <span class="Identifier">errno</span> <span class="Other">=</span> <span class="Identifier">getErrno</span><span class="Other">(</span><span class="Other">)</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    raises OSError or its SubError. refer to errno even under Windows.
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L139" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L139" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="raiseExcWithPath-procs-all">
-  <div id="raiseExcWithPath,PathLike,typedesc,OSErrorCode,string">
-  <dt><pre><span class="Keyword">func</span> <a href="#raiseExcWithPath%2CPathLike%2Ctypedesc%2COSErrorCode%2Cstring"><span class="Identifier">raiseExcWithPath</span></a><span class="Other">(</span><span class="Identifier">fp</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">exc</span><span class="Other">:</span> <span class="Identifier">typedesc</span><span class="Other">;</span> <span class="Identifier">err</span><span class="Other">:</span> <span class="Identifier">OSErrorCode</span><span class="Other">;</span>
-                      <span class="Identifier">additionalInfo</span><span class="Other">:</span> <span class="Identifier">string</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L60" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L60" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="raiseExcWithPath,PathLike,typedesc,OSErrorCode,proc">
-  <dt><pre><span class="Keyword">proc</span> <a href="#raiseExcWithPath%2CPathLike%2Ctypedesc%2COSErrorCode%2Cproc"><span class="Identifier">raiseExcWithPath</span></a><span class="Other">(</span><span class="Identifier">fp</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">exc</span><span class="Other">:</span> <span class="Identifier">typedesc</span><span class="Other">;</span> <span class="Identifier">err</span><span class="Other">:</span> <span class="Identifier">OSErrorCode</span><span class="Other">;</span>
-                      <span class="Identifier">osErrorMsgCb</span><span class="Other">:</span> <span class="Keyword">proc</span> <span class="Other">=</span> <span class="Identifier">osErrorMsg</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L56" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L56" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="raiseExcWithPath,PathLike">
-  <dt><pre><span class="Keyword">proc</span> <a href="#raiseExcWithPath%2CPathLike"><span class="Identifier">raiseExcWithPath</span></a><span class="Other">(</span><span class="Identifier">p</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">)</span> {.<span class="Identifier">sideEffect</span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L78" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L78" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="raiseExcWithPath,PathLike,OSErrorCode">
-  <dt><pre><span class="Keyword">proc</span> <a href="#raiseExcWithPath%2CPathLike%2COSErrorCode"><span class="Identifier">raiseExcWithPath</span></a><span class="Other">(</span><span class="Identifier">p</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">errCode</span><span class="Other">:</span> <span class="Identifier">OSErrorCode</span><span class="Other">)</span> {.<span class="Identifier">sideEffect</span>.}</pre></dt>
-  <dd>
-    
-    raises OSError or its one of SubError type
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L71" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L71" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="raiseExcWithPath2-procs-all">
-  <div id="raiseExcWithPath2,PathLike,PathLike">
-  <dt><pre><span class="Keyword">proc</span> <a href="#raiseExcWithPath2%2CPathLike%2CPathLike"><span class="Identifier">raiseExcWithPath2</span></a><span class="Other">(</span><span class="Identifier">src</span><span class="Other">,</span> <span class="Identifier">dst</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L87" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L87" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-
-  </dl>
-</div>
-<div class="section" id="18">
-  <h1><a class="toc-backref" href="#18">Templates</a></h1>
-  <dl class="item">
-    <div id="noWeirdTarget-templates-all">
-  <div id="noWeirdTarget.t">
-  <dt><pre><span class="Keyword">template</span> <a href="#noWeirdTarget.t"><span class="Identifier">noWeirdTarget</span></a><span class="Other">(</span><span class="Identifier">def</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L66" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L66" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="osErrorMsgWithPath-templates-all">
-  <div id="osErrorMsgWithPath.t,PathLike,OSErrorCode">
-  <dt><pre><span class="Keyword">template</span> <a href="#osErrorMsgWithPath.t%2CPathLike%2COSErrorCode"><span class="Identifier">osErrorMsgWithPath</span></a><span class="Other">(</span><span class="Identifier">fp</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">err</span><span class="Other">:</span> <span class="Identifier">OSErrorCode</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L52" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L52" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="osErrorMsgWithPath.t,PathLike,OSErrorCode,">
-  <dt><pre><span class="Keyword">template</span> <a href="#osErrorMsgWithPath.t%2CPathLike%2COSErrorCode%2C"><span class="Identifier">osErrorMsgWithPath</span></a><span class="Other">(</span><span class="Identifier">fp</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">err</span><span class="Other">:</span> <span class="Identifier">OSErrorCode</span><span class="Other">;</span> <span class="Identifier">osErrorMsgCb</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span></pre></dt>
-  <dd>
-    
-    always suffixed with a <tt class="docutils literal"><span class="pre"><span class="Operator">\</span><span class="Identifier">n</span></span></tt>
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L36" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L36" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="tryOsOp-templates-all">
-  <div id="tryOsOp.t,PathLike,PathLike,">
-  <dt><pre><span class="Keyword">template</span> <a href="#tryOsOp.t%2CPathLike%2CPathLike%2C"><span class="Identifier">tryOsOp</span></a><span class="Other">(</span><span class="Identifier">p1</span><span class="Other">,</span> <span class="Identifier">p2</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">body</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L113" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L113" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="tryOsOp.t,PathLike,">
-  <dt><pre><span class="Keyword">template</span> <a href="#tryOsOp.t%2CPathLike%2C"><span class="Identifier">tryOsOp</span></a><span class="Other">(</span><span class="Identifier">p</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">body</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L96" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L96" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="tryOsOp.t,PathLike,bool,">
-  <dt><pre><span class="Keyword">template</span> <a href="#tryOsOp.t%2CPathLike%2Cbool%2C"><span class="Identifier">tryOsOp</span></a><span class="Other">(</span><span class="Identifier">p</span><span class="Other">:</span> <a href="../io_abc.html#PathLike"><span class="Identifier">PathLike</span></a><span class="Other">;</span> <span class="Identifier">raiseCond</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">;</span> <span class="Identifier">body</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L101" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L101" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="tryOsOp.t,bool,">
-  <dt><pre><span class="Keyword">template</span> <a href="#tryOsOp.t%2Cbool%2C"><span class="Identifier">tryOsOp</span></a><span class="Other">(</span><span class="Identifier">raiseCond</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">;</span> <span class="Identifier">body</span><span class="Other">)</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pyerrors/oserr.nim#L107" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pyerrors/oserr.nim#L107" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-
-  </dl>
-</div>
-<div class="section" id="19">
-  <h1><a class="toc-backref" href="#19">Exports</a></h1>
-  <dl class="item">
-    <a href="oserr/types.html#NotADirectoryError"><span class="Identifier">NotADirectoryError</span></a>, <a href="oserr/types.html#PermissionError"><span class="Identifier">PermissionError</span></a>, <a href="oserr/types.html#BlockingIOError"><span class="Identifier">BlockingIOError</span></a>, <a href="oserr/oserror_decl.html#PyOSError"><span class="Identifier">PyOSError</span></a>, <a href="oserr/types.html#ConnectionAbortedError"><span class="Identifier">ConnectionAbortedError</span></a>, <a href="oserr/types.html#BrokenPipeError"><span class="Identifier">BrokenPipeError</span></a>, <a href="oserr/types.html#ProcessLookupError"><span class="Identifier">ProcessLookupError</span></a>, <a href="oserr/types.html#FileNotFoundError"><span class="Identifier">FileNotFoundError</span></a>, <a href="oserr/types.html#InterruptedError"><span class="Identifier">InterruptedError</span></a>, <a href="oserr/types.html#ConnectionError"><span class="Identifier">ConnectionError</span></a>, <a href="oserr/types.html#ConnectionResetError"><span class="Identifier">ConnectionResetError</span></a>, <a href="oserr/types.html#ChildProcessError"><span class="Identifier">ChildProcessError</span></a>, <a href="oserr/types.html#FileExistsError"><span class="Identifier">FileExistsError</span></a>, <a href="oserr/types.html#TimeoutError"><span class="Identifier">TimeoutError</span></a>, <a href="oserr/types.html#ConnectionRefusedError"><span class="Identifier">ConnectionRefusedError</span></a>, <a href="oserr/types.html#IsADirectoryError"><span class="Identifier">IsADirectoryError</span></a>, <a href="oserr/oserror_str.html#$,ref.PyOSError"><span class="Identifier">$</span></a>, <a href="oserr/init.html#BlockingIOError,string"><span class="Identifier">BlockingIOError</span></a>, <a href="oserr/init.html#BlockingIOError,cint,string,int,cint,string"><span class="Identifier">BlockingIOError</span></a>, <a href="oserr/init.html#PyOSError,string"><span class="Identifier">PyOSError</span></a>, <a href="oserr/init.html#newBlockingIOError,cint,string,int,cint,string"><span class="Identifier">newBlockingIOError</span></a>, <a href="oserr/init.html#newPyOSError,cint,string,string,cint,string"><span class="Identifier">newPyOSError</span></a>, <a href="oserr/init.html#PyOSError,cint,string,string,cint,string"><span class="Identifier">PyOSError</span></a>, <a href="oserr/init.html#newPyOSError,string"><span class="Identifier">newPyOSError</span></a>, <a href="oserr/init.html#newBlockingIOError,string"><span class="Identifier">newBlockingIOError</span></a>
+    <a class="reference external" href="util.html">util</a>
   </dl>
 </div>
 
@@ -354,7 +85,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2025-12-18 11:47:15 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-07 17:33:43 UTC</small>
       </div>
     </div>
   </div>

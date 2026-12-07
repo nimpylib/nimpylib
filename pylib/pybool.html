@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>src/pylib/pybool</title>
+<title>pylib/pybool</title>
 
 <!-- Google fonts -->
 <link href='https://fonts.googleapis.com/css?family=Lato:400,600,900' rel='stylesheet' type='text/css'/>
@@ -16,86 +16,59 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.6">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.6"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
+    <input type="checkbox" id="nav-toggle" hidden>
+    <label for="nav-toggle" id="nav-burger">&#9776;</label>
+    <label for="nav-toggle" id="nav-overlay"></label>
     <div class="container">
-      <h1 class="title">src/pylib/pybool</h1>
+      <h1 class="title">pylib/pybool</h1>
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
   <a class="reference reference-toplevel" href="#6" id="56">Imports</a>
 </li>
 <li>
   <details open>
-    <summary><a class="reference reference-toplevel" href="#7" id="57">Types</a></summary>
-    <ul class="simple simple-toc-section">
-      <li><a class="reference" href="#PyBool" title="PyBool = distinct bool">PyBool</a></li>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#10" id="60">Consts</a></summary>
-    <ul class="simple simple-toc-section">
-      <li><a class="reference" href="#False" title="False = false">False</a></li>
-<li><a class="reference" href="#True" title="True = true">True</a></li>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
     <summary><a class="reference reference-toplevel" href="#12" id="62">Procs</a></summary>
     <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">$
-  <li><a class="reference" href="#%24" title="`$`(self: PyBool): string">`$`(self: PyBool): string</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">==
-  <li><a class="reference" href="#%3D%3D%2Cbool%2C" title="`==`(b: bool; self: PyBool): PyBool">`==`(b: bool; self: PyBool): PyBool</a></li>
-<li><a class="reference" href="#%3D%3D%2C%2Cbool" title="`==`(self: PyBool; b: bool): PyBool">`==`(self: PyBool; b: bool): PyBool</a></li>
-<li><a class="reference" href="#%3D%3D%2C%2C" title="`==`(self: PyBool; opyb: PyBool): PyBool">`==`(self: PyBool; opyb: PyBool): PyBool</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">all
+      <ul class="simple nested-toc-section">all
   <li><a class="reference" href="#all%2CIterable%5BT%5D" title="all[T](iter: Iterable[T]): PyBool">all[T](iter: Iterable[T]): PyBool</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">and
-  <li><a class="reference" href="#and%2Cbool%2C" title="`and`(b: bool; self: PyBool): PyBool">`and`(b: bool; self: PyBool): PyBool</a></li>
-<li><a class="reference" href="#and%2C%2Cbool" title="`and`(self: PyBool; b: bool): PyBool">`and`(self: PyBool; b: bool): PyBool</a></li>
-<li><a class="reference" href="#and%2C%2C" title="`and`(self: PyBool; opyb: PyBool): PyBool">`and`(self: PyBool; opyb: PyBool): PyBool</a></li>
-<li><a class="reference" href="#and%2CT%2CT" title="`and`[T](nself, npyb: T): T">`and`[T](nself, npyb: T): T</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">any
@@ -104,59 +77,6 @@
 </ul>
 <ul class="simple nested-toc-section">bool
   <li><a class="reference" href="#bool%2CT" title="bool[T](arg: T): PyBool">bool[T](arg: T): PyBool</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">is
-  <li><a class="reference" href="#is%2C%2C" title="`is`(self: PyBool; opyb: PyBool): PyBool">`is`(self: PyBool; opyb: PyBool): PyBool</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">not
-  <li><a class="reference" href="#not" title="`not`(self: PyBool): PyBool">`not`(self: PyBool): PyBool</a></li>
-<li><a class="reference" href="#not%2CT" title="`not`[T](nself: T): PyBool">`not`[T](nself: T): PyBool</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">or
-  <li><a class="reference" href="#or%2Cbool%2C" title="`or`(b: bool; self: PyBool): PyBool">`or`(b: bool; self: PyBool): PyBool</a></li>
-<li><a class="reference" href="#or%2C%2Cbool" title="`or`(self: PyBool; b: bool): PyBool">`or`(self: PyBool; b: bool): PyBool</a></li>
-<li><a class="reference" href="#or%2C%2C" title="`or`(self: PyBool; opyb: PyBool): PyBool">`or`(self: PyBool; opyb: PyBool): PyBool</a></li>
-<li><a class="reference" href="#or%2CT%2CT" title="`or`[T](nself, npyb: T): T">`or`[T](nself, npyb: T): T</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">repr
-  <li><a class="reference" href="#repr" title="repr(self: PyBool): string">repr(self: PyBool): string</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">xor
-  <li><a class="reference" href="#xor%2C%2C" title="`xor`(self: PyBool; opyb: PyBool): PyBool">`xor`(self: PyBool; opyb: PyBool): PyBool</a></li>
-
-</ul>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#16" id="66">Converters</a></summary>
-    <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">pybool
-  <li><a class="reference" href="#pybool.c%2Cbool" title="pybool(x: bool): PyBool">pybool(x: bool): PyBool</a></li>
-<li><a class="reference" href="#pybool.c%2CT" title="pybool[T](x: T): PyBool">pybool[T](x: T): PyBool</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">toNimBool
-  <li><a class="reference" href="#toNimBool.c" title="toNimBool(self: PyBool): bool">toNimBool(self: PyBool): bool</a></li>
-
-</ul>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#18" id="68">Templates</a></summary>
-    <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">toBool
-  <li><a class="reference" href="#toBool.t%2CT" title="toBool[T](arg: T): bool">toBool[T](arg: T): bool</a></li>
 
 </ul>
 
@@ -168,368 +88,48 @@
 
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
     <div id="tocRoot"></div>
     
     <p class="module-desc"></p>
     <div class="section" id="6">
   <h1><a class="toc-backref" href="#6">Imports</a></h1>
   <dl class="item">
-    <a class="reference external" href="collections_abc.html">collections_abc</a>, <a class="reference external" href="noneType.html">noneType</a>
-  </dl>
-</div>
-<div class="section" id="7">
-  <h1><a class="toc-backref" href="#7">Types</a></h1>
-  <dl class="item">
-    <div id="PyBool">
-  <dt><pre><a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> <span class="Other">=</span> <span class="Keyword">distinct</span> <span class="Identifier">bool</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L7" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L7" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-  </dl>
-</div>
-<div class="section" id="10">
-  <h1><a class="toc-backref" href="#10">Consts</a></h1>
-  <dl class="item">
-    <div id="False">
-  <dt><pre><a href="pybool.html#False"><span class="Identifier">False</span></a> <span class="Other">=</span> <span class="DecNumber">false</span></pre></dt>
-  <dd>
-    
-    False
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L11" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L11" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="True">
-  <dt><pre><a href="pybool.html#True"><span class="Identifier">True</span></a> <span class="Other">=</span> <span class="DecNumber">true</span></pre></dt>
-  <dd>
-    
-    True
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L10" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L10" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
+    <a class="reference external" href="collections_abc.html">collections_abc</a>
   </dl>
 </div>
 <div class="section" id="12">
   <h1><a class="toc-backref" href="#12">Procs</a></h1>
   <dl class="item">
-    <div id="$-procs-all">
-  <div id="$">
-  <dt><pre><span class="Keyword">func</span> <a href="#%24"><span class="Identifier">`$`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    <p>alias for <a class="reference internal nimdoc" title="proc repr(self: PyBool): string" href="#repr">repr</a></p>
-<p>NOTE: CPython's <tt class="docutils literal"><span class="pre"><span class="Identifier">bool</span></span></tt>'s <tt class="docutils literal"><span class="pre"><span class="Identifier">__str__</span></span></tt> is itself not defined, which is inherted from <tt class="docutils literal"><span class="pre"><span class="Keyword">object</span></span></tt>, which will call <tt class="docutils literal"><span class="pre"><span class="Identifier">obj</span><span class="Operator">.</span><span class="Identifier">__repr__</span></span></tt> as fallback. This minics it.</p>
-
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L30" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L30" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="==-procs-all">
-  <div id="==,bool,">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3D%3D%2Cbool%2C"><span class="Identifier">`==`</span></a><span class="Other">(</span><span class="Identifier">b</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">;</span> <span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L18" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L18" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="==,,bool">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3D%3D%2C%2Cbool"><span class="Identifier">`==`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">b</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L16" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L16" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="==,,">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3D%3D%2C%2C"><span class="Identifier">`==`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">opyb</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L15" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L15" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="all-procs-all">
+    <div id="all-procs-all">
   <div id="all,Iterable[T]">
-  <dt><pre><span class="Keyword">func</span> <a href="#all%2CIterable%5BT%5D"><span class="Identifier">all</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">iter</span><span class="Other">:</span> <a href="collections_abc/iters.html#Iterable"><span class="Identifier">Iterable</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#all%2CIterable%5BT%5D"><span class="Identifier">all</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">iter</span><span class="Other">:</span> <span class="Identifier">Iterable</span><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyBool</span></pre></dt>
   <dd>
     
     Checks if all values in iterable are truthy
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L112" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L112" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="and-procs-all">
-  <div id="and,bool,">
-  <dt><pre><span class="Keyword">func</span> <a href="#and%2Cbool%2C"><span class="Identifier">`and`</span></a><span class="Other">(</span><span class="Identifier">b</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">;</span> <span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
     
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L22" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L22" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="and,,bool">
-  <dt><pre><span class="Keyword">func</span> <a href="#and%2C%2Cbool"><span class="Identifier">`and`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">b</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L16" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L16" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="and,,">
-  <dt><pre><span class="Keyword">func</span> <a href="#and%2C%2C"><span class="Identifier">`and`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">opyb</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L15" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L15" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="and,T,T">
-  <dt><pre><span class="Keyword">func</span> <a href="#and%2CT%2CT"><span class="Identifier">`and`</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">nself</span><span class="Other">,</span> <span class="Identifier">npyb</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">T</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L105" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L105" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 
 </div>
 <div id="any-procs-all">
   <div id="any,Iterable[T]">
-  <dt><pre><span class="Keyword">func</span> <a href="#any%2CIterable%5BT%5D"><span class="Identifier">any</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">iter</span><span class="Other">:</span> <a href="collections_abc/iters.html#Iterable"><span class="Identifier">Iterable</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#any%2CIterable%5BT%5D"><span class="Identifier">any</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">iter</span><span class="Other">:</span> <span class="Identifier">Iterable</span><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyBool</span></pre></dt>
   <dd>
     
     Checks if at least one value in iterable is truthy
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L119" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L119" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="bool-procs-all">
   <div id="bool,T">
-  <dt><pre><span class="Keyword">proc</span> <a href="#bool%2CT"><span class="Identifier">bool</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">arg</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a></pre></dt>
+  <dt><pre><span class="Keyword">proc</span> <a href="#bool%2CT"><span class="Identifier">bool</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">arg</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyBool</span></pre></dt>
   <dd>
     
-    Alias for <a class="reference internal nimdoc" title="converter pybool (2 overloads)" href="#pybool-converters-all">pybool</a>
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L110" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L110" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="is-procs-all">
-  <div id="is,,">
-  <dt><pre><span class="Keyword">func</span> <a href="#is%2C%2C"><span class="Identifier">`is`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">opyb</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
+    Alias for <a class="reference internal" href="#pybool">pybool</a>
     
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L19" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L19" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="not-procs-all">
-  <div id="not">
-  <dt><pre><span class="Keyword">func</span> <a href="#not"><span class="Identifier">`not`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L21" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L21" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="not,T">
-  <dt><pre><span class="Keyword">func</span> <a href="#not%2CT"><span class="Identifier">`not`</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">nself</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L104" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L104" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="or-procs-all">
-  <div id="or,bool,">
-  <dt><pre><span class="Keyword">func</span> <a href="#or%2Cbool%2C"><span class="Identifier">`or`</span></a><span class="Other">(</span><span class="Identifier">b</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">;</span> <span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L23" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L23" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="or,,bool">
-  <dt><pre><span class="Keyword">func</span> <a href="#or%2C%2Cbool"><span class="Identifier">`or`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">b</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L16" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L16" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="or,,">
-  <dt><pre><span class="Keyword">func</span> <a href="#or%2C%2C"><span class="Identifier">`or`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">opyb</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L15" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L15" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="or,T,T">
-  <dt><pre><span class="Keyword">func</span> <a href="#or%2CT%2CT"><span class="Identifier">`or`</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">nself</span><span class="Other">,</span> <span class="Identifier">npyb</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">T</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L107" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L107" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="repr-procs-all">
-  <div id="repr">
-  <dt><pre><span class="Keyword">func</span> <a href="#repr"><span class="Identifier">repr</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    Returns &quot;True&quot; or &quot;False&quot;
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L25" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L25" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="xor-procs-all">
-  <div id="xor,,">
-  <dt><pre><span class="Keyword">func</span> <a href="#xor%2C%2C"><span class="Identifier">`xor`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">;</span> <span class="Identifier">opyb</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span class="Identifier">borrow</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    EXT
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L20" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L20" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-
-  </dl>
-</div>
-<div class="section" id="16">
-  <h1><a class="toc-backref" href="#16">Converters</a></h1>
-  <dl class="item">
-    <div id="pybool-converters-all">
-  <div id="pybool.c,bool">
-  <dt><pre><span class="Keyword">converter</span> <a href="#pybool.c%2Cbool"><span class="Identifier">pybool</span></a><span class="Other">(</span><span class="Identifier">x</span><span class="Other">:</span> <span class="Identifier">bool</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L93" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L93" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="pybool.c,T">
-  <dt><pre><span class="Keyword">converter</span> <a href="#pybool.c%2CT"><span class="Identifier">pybool</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">x</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a></pre></dt>
-  <dd>
-    
-    <p>Converts any to <tt class="docutils literal"><span class="pre"><span class="Identifier">PyBool</span></span></tt></p>
-<p>NOTE: In Nim, &quot;implicit converter chain is not support&quot;. (See <a class="reference external" href="https://nim-lang.org/docs/manual.html#converters">manual.html</a>). Therefore any type can be implicitly converted to <tt class="docutils literal"><span class="pre"><span class="Identifier">PyBool</span></span></tt>, not <tt class="docutils literal"><span class="pre"><span class="Identifier">bool</span></span></tt>, which, however, is desired, as if any is convertible to bool, then there'll be ## compile-error for <tt class="docutils literal"><span class="pre"><span class="Identifier">repr</span><span class="Punctuation">(</span><span class="Operator">&lt;</span><span class="Identifier">list</span><span class="Operator">&gt;</span><span class="Punctuation">)</span></span></tt></p>
-
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L94" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L94" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="toNimBool-converters-all">
-  <div id="toNimBool.c">
-  <dt><pre><span class="Keyword">converter</span> <a href="#toNimBool.c"><span class="Identifier">toNimBool</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybool.html#PyBool"><span class="Identifier">PyBool</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L92" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L92" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-
-  </dl>
-</div>
-<div class="section" id="18">
-  <h1><a class="toc-backref" href="#18">Templates</a></h1>
-  <dl class="item">
-    <div id="toBool-templates-all">
-  <div id="toBool.t,T">
-  <dt><pre><span class="Keyword">template</span> <a href="#toBool.t%2CT"><span class="Identifier">toBool</span></a><span class="Other">[</span><span class="Identifier">T</span><span class="Other">]</span><span class="Other">(</span><span class="Identifier">arg</span><span class="Other">:</span> <span class="Identifier">T</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span></pre></dt>
-  <dd>
-    
-    Converts argument to boolean, checking python-like truthiness.
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybool.nim#L62" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybool.nim#L62" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 
@@ -544,7 +144,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2025-12-18 11:47:01 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-07 17:33:42 UTC</small>
       </div>
     </div>
   </div>

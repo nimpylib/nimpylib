@@ -1,57 +1,47 @@
-nimTitle	pybytearray	pylib/pybytearray.html	module src/pylib/pybytearray		0
-nim	PyByteArray	pylib/pybytearray.html#PyByteArray	type PyByteArray		11
-nim	BytesLike	pylib/pybytearray.html#BytesLike	type BytesLike		13
-nim	newPyByteArray	pylib/pybytearray.html#newPyByteArray	proc newPyByteArray(): PyByteArray		18
-nim	newPyByteArray	pylib/pybytearray.html#newPyByteArray,sinkstring	proc newPyByteArray(s: sink string): PyByteArray		19
-nim	newPyByteArray	pylib/pybytearray.html#newPyByteArray,int	proc newPyByteArray(len: int): PyByteArray		20
-nim	bytes	pylib/pybytearray.html#bytes,sinkPyByteArray	proc bytes(self: sink PyByteArray): PyBytes		22
-nim	toPyBytes	pylib/pybytearray.html#toPyBytes.c	converter toPyBytes(self: PyByteArray): PyBytes		27
-nim	getCharPtr	pylib/pybytearray.html#getCharPtr,,_2	proc getCharPtr(self: PyByteArray; i: Natural | Natural): ptr char		30
-nim	`==`	pylib/pybytearray.html#==,,PyBytes_2	proc `==`(self: PyByteArray; other: PyBytes): bool		39
-nim	`==`	pylib/pybytearray.html#==,,PyByteArray	proc `==`(self: PyByteArray; other: PyByteArray): bool		42
-nim	`<=`	pylib/pybytearray.html#<=,,PyBytes	proc `<=`(self: PyByteArray; other: PyBytes): bool		39
-nim	`<=`	pylib/pybytearray.html#<=,,PyByteArray	proc `<=`(self: PyByteArray; other: PyByteArray): bool		43
-nim	`<`	pylib/pybytearray.html#<,,PyBytes	proc `<`(self: PyByteArray; other: PyBytes): bool		39
-nim	`<`	pylib/pybytearray.html#<,,PyByteArray	proc `<`(self: PyByteArray; other: PyByteArray): bool		44
-nim	`$`	pylib/pybytearray.html#$_2	proc `$`(self: PyByteArray): string		46
-nim	toNimString	pylib/pybytearray.html#toNimString,PyByteArray	proc toNimString(self: PyByteArray): string		47
-nim	toNimString	pylib/pybytearray.html#toNimString,PyByteArray_2	proc toNimString(self: var PyByteArray): var string		48
-nim	`%`	pylib/pybytearray.html#%.m,PyByteArray,untyped	macro `%`(s: PyByteArray; args: untyped): PyByteArray		50
-nim	bytearray	pylib/pybytearray.html#bytearray	proc bytearray(): PyByteArray		52
-nim	bytearray	pylib/pybytearray.html#bytearray,BytesLike	proc bytearray(o: BytesLike): PyByteArray		53
-nim	bytearray	pylib/pybytearray.html#bytearray,string	proc bytearray(s: string): PyByteArray		54
-nim	bytearray	pylib/pybytearray.html#bytearray,int	proc bytearray(nbytes: int): PyByteArray		56
-nim	bytearray	pylib/pybytearray.html#bytearray,Iterable[char]	proc bytearray(it: Iterable[char]): PyByteArray		61
-nim	bytearray	pylib/pybytearray.html#bytearray,Iterable[int]	proc bytearray(it: Iterable[int]): PyByteArray		67
-nim	chars	pylib/pybytearray.html#chars.i_2	iterator chars(self: PyByteArray): char		73
-nim	items	pylib/pybytearray.html#items.i_2	iterator items(self: PyByteArray): int		77
-nim	len	pylib/pybytearray.html#len_2	proc len(self: PyByteArray): int		81
-nim	`[]=`	pylib/pybytearray.html#[]=,,int,int	proc `[]=`(mself: PyByteArray; i: int; val: int)		94
-nim	getChar	pylib/pybytearray.html#getChar,,Natural_2	proc getChar(self: PyByteArray; i: Natural): char		97
-nim	`[]`	pylib/pybytearray.html#[],,Slice[int]_2	proc `[]`(self: PyByteArray; i: Slice[int]): PyByteArray		98
-nim	`[]`	pylib/pybytearray.html#[],,HSlice[int,BackwardsIndex]_2	proc `[]`(self: PyByteArray; i: HSlice[int, BackwardsIndex]): PyByteArray		105
-nim	`[]=`	pylib/pybytearray.html#[]=,,Slice[int],BytesLike	proc `[]=`(mself: PyByteArray; i: Slice[int]; val: BytesLike)		108
-nim	`[]=`	pylib/pybytearray.html#[]=,,HSlice[int,BackwardsIndex],BytesLike	proc `[]=`(mself: PyByteArray; i: HSlice[int, BackwardsIndex]; val: BytesLike)		115
-nim	append	pylib/pybytearray.html#append,,int	proc append(mself: PyByteArray; val: int)		118
-nim	extend	pylib/pybytearray.html#extend,,BytesLike	proc extend(mself: PyByteArray; other: BytesLike)		119
-nim	`+=`	pylib/pybytearray.html#+=,,BytesLike	proc `+=`(mself: PyByteArray; other: BytesLike)		120
-nim	copy	pylib/pybytearray.html#copy	proc copy(self: PyByteArray): PyByteArray		123
-nim	insert	pylib/pybytearray.html#insert,,int,int	proc insert(mself: PyByteArray; i: int; val: int)		127
-nim	pop	pylib/pybytearray.html#pop	proc pop(mself: PyByteArray): int		131
-nim	remove	pylib/pybytearray.html#remove,,int	proc remove(mself: PyByteArray; val: int)		136
-nim	delitem	pylib/pybytearray.html#delitem,,int	proc delitem(mself: PyByteArray; i: int)		142
-nim	clear	pylib/pybytearray.html#clear	proc clear(mself: PyByteArray)		146
-nim	`*=`	pylib/pybytearray.html#*=,,int	proc `*=`(mself: PyByteArray; n: int)		148
-nim	reverse	pylib/pybytearray.html#reverse	proc reverse(mself: PyByteArray)		160
+nimTitle	pybytearray	pylib/pybytearray.html	module pylib/pybytearray		0
+nim	`==`	pylib/pybytearray.html#==,,PyBytes	proc `==`(self: PyByteArray; other: PyBytes): bool		17
+nim	`==`	pylib/pybytearray.html#==,,PyByteArray	proc `==`(self: PyByteArray; other: PyByteArray): bool		20
+nim	`<=`	pylib/pybytearray.html#<=,,PyBytes	proc `<=`(self: PyByteArray; other: PyBytes): bool		17
+nim	`<=`	pylib/pybytearray.html#<=,,PyByteArray	proc `<=`(self: PyByteArray; other: PyByteArray): bool		21
+nim	`<`	pylib/pybytearray.html#<,,PyBytes	proc `<`(self: PyByteArray; other: PyBytes): bool		17
+nim	`<`	pylib/pybytearray.html#<,,PyByteArray	proc `<`(self: PyByteArray; other: PyByteArray): bool		22
+nim	`$`	pylib/pybytearray.html#$	proc `$`(self: PyByteArray): string		24
+nim	toNimString	pylib/pybytearray.html#toNimString,PyByteArray	proc toNimString(self: PyByteArray): string		25
+nim	toNimString	pylib/pybytearray.html#toNimString,PyByteArray_2	proc toNimString(self: var PyByteArray): var string		26
+nim	`%`	pylib/pybytearray.html#%.m,PyByteArray,untyped	macro `%`(s: PyByteArray; args: untyped): PyByteArray		28
+nim	bytearray	pylib/pybytearray.html#bytearray	proc bytearray(): PyByteArray		30
+nim	bytearray	pylib/pybytearray.html#bytearray,BytesLike	proc bytearray(o: BytesLike): PyByteArray		31
+nim	bytearray	pylib/pybytearray.html#bytearray,string	proc bytearray(s: string): PyByteArray		32
+nim	bytearray	pylib/pybytearray.html#bytearray,int	proc bytearray(nbytes: int): PyByteArray		34
+nim	bytearray	pylib/pybytearray.html#bytearray,Iterable[char]	proc bytearray(it: Iterable[char]): PyByteArray		39
+nim	bytearray	pylib/pybytearray.html#bytearray,Iterable[int]	proc bytearray(it: Iterable[int]): PyByteArray		45
+nim	chars	pylib/pybytearray.html#chars.i	iterator chars(self: PyByteArray): char		51
+nim	items	pylib/pybytearray.html#items.i	iterator items(self: PyByteArray): int		55
+nim	len	pylib/pybytearray.html#len	proc len(self: PyByteArray): int		59
+nim	`[]=`	pylib/pybytearray.html#[]=,,int,int	proc `[]=`(mself; i: int; val: int)		72
+nim	getChar	pylib/pybytearray.html#getChar,,Natural	proc getChar(self: PyByteArray; i: Natural): char		75
+nim	`[]`	pylib/pybytearray.html#[],,Slice[int]	proc `[]`(self: PyByteArray; i: Slice[int]): PyByteArray		76
+nim	`[]`	pylib/pybytearray.html#[],,HSlice[int,BackwardsIndex]	proc `[]`(self: PyByteArray; i: HSlice[int, BackwardsIndex]): PyByteArray		83
+nim	`[]=`	pylib/pybytearray.html#[]=,,Slice[int],BytesLike	proc `[]=`(mself; i: Slice[int]; val: BytesLike)		86
+nim	`[]=`	pylib/pybytearray.html#[]=,,HSlice[int,BackwardsIndex],BytesLike	proc `[]=`(mself; i: HSlice[int, BackwardsIndex]; val: BytesLike)		93
+nim	append	pylib/pybytearray.html#append,,int	proc append(mself; val: int)		96
+nim	extend	pylib/pybytearray.html#extend,,BytesLike	proc extend(mself; other: BytesLike)		97
+nim	`+=`	pylib/pybytearray.html#+=,,BytesLike	proc `+=`(mself; other: BytesLike)		98
+nim	insert	pylib/pybytearray.html#insert,,int,int	proc insert(mself; i: int; val: int)		103
+nim	pop	pylib/pybytearray.html#pop	proc pop(mself): int		107
+nim	remove	pylib/pybytearray.html#remove,,int	proc remove(mself; val: int)		112
+nim	delitem	pylib/pybytearray.html#delitem,,int	proc delitem(mself; i: int)		118
+nim	clear	pylib/pybytearray.html#clear	proc clear(mself)		122
+nim	`*=`	pylib/pybytearray.html#*=,,int	proc `*=`(mself; n: int)		124
+nim	reverse	pylib/pybytearray.html#reverse	proc reverse(mself)		136
 nim	delitem	pylib/pybytearray.html#delitem,PyByteArray,Slice[int]	proc delitem(ms: var PyByteArray; indices: Slice[int])		13
-nim	delitem	pylib/pybytearray.html#delitem,PyByteArray,PySlice	proc delitem(ms: var PyByteArray; indices: PySlice)		165
-nim	`[]=`	pylib/pybytearray.html#[]=,PyByteArray,Slice[int],Sequence[int]	proc `[]=`(ms: var PyByteArray; indices: Slice[int]; o: Sequence[int])		166
-nimgrp	delitem	pylib/pybytearray.html#delitem-procs-all	proc		142
-nimgrp	==	pylib/pybytearray.html#==-procs-all	proc		42
-nimgrp	bytearray	pylib/pybytearray.html#bytearray-procs-all	proc		52
-nimgrp	[]=	pylib/pybytearray.html#[]=-procs-all	proc		94
-nimgrp	[]	pylib/pybytearray.html#[]-procs-all	proc		98
-nimgrp	<=	pylib/pybytearray.html#<=-procs-all	proc		43
-nimgrp	<	pylib/pybytearray.html#<-procs-all	proc		44
-nimgrp	newpybytearray	pylib/pybytearray.html#newPyByteArray-procs-all	proc		18
-nimgrp	tonimstring	pylib/pybytearray.html#toNimString-procs-all	proc		47
+nim	delitem	pylib/pybytearray.html#delitem,PyByteArray,PySlice	proc delitem(ms: var PyByteArray; indices: PySlice)		141
+nim	`[]=`	pylib/pybytearray.html#[]=,PyByteArray,Slice[int],Sequence[int]	proc `[]=`(ms: var PyByteArray; indices: Slice[int]; o: Sequence[int])		142
+nimgrp	delitem	pylib/pybytearray.html#delitem-procs-all	proc		118
+nimgrp	==	pylib/pybytearray.html#==-procs-all	proc		20
+nimgrp	bytearray	pylib/pybytearray.html#bytearray-procs-all	proc		30
+nimgrp	[]=	pylib/pybytearray.html#[]=-procs-all	proc		72
+nimgrp	[]	pylib/pybytearray.html#[]-procs-all	proc		76
+nimgrp	<=	pylib/pybytearray.html#<=-procs-all	proc		21
+nimgrp	<	pylib/pybytearray.html#<-procs-all	proc		22
+nimgrp	tonimstring	pylib/pybytearray.html#toNimString-procs-all	proc		25

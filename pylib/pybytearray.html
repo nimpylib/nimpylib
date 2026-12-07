@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>src/pylib/pybytearray</title>
+<title>pylib/pybytearray</title>
 
 <!-- Google fonts -->
 <link href='https://fonts.googleapis.com/css?family=Lato:400,600,900' rel='stylesheet' type='text/css'/>
@@ -16,68 +16,67 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.6">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.6"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
+    <input type="checkbox" id="nav-toggle" hidden>
+    <label for="nav-toggle" id="nav-burger">&#9776;</label>
+    <label for="nav-toggle" id="nav-overlay"></label>
     <div class="container">
-      <h1 class="title">src/pylib/pybytearray</h1>
+      <h1 class="title">pylib/pybytearray</h1>
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
   <a class="reference reference-toplevel" href="#6" id="56">Imports</a>
 </li>
 <li>
   <details open>
-    <summary><a class="reference reference-toplevel" href="#7" id="57">Types</a></summary>
-    <ul class="simple simple-toc-section">
-      <li><a class="reference" href="#BytesLike" title="BytesLike = PyByteArray | PyBytes">BytesLike</a></li>
-<li><a class="reference" href="#PyByteArray" title="PyByteArray = ref object">PyByteArray</a></li>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
     <summary><a class="reference reference-toplevel" href="#12" id="62">Procs</a></summary>
     <ul class="simple simple-toc-section">
       <ul class="simple nested-toc-section">$
-  <li><a class="reference" href="#%24_2" title="`$`(self: PyByteArray): string">`$`(self: PyByteArray): string</a></li>
+  <li><a class="reference" href="#%24" title="`$`(self: PyByteArray): string">`$`(self: PyByteArray): string</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">*=
-  <li><a class="reference" href="#%2A%3D%2C%2Cint" title="`*=`(mself: PyByteArray; n: int)">`*=`(mself: PyByteArray; n: int)</a></li>
+  <li><a class="reference" href="#%2A%3D%2C%2Cint" title="`*=`(mself; n: int)">`*=`(mself; n: int)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">+=
-  <li><a class="reference" href="#%2B%3D%2C%2CBytesLike" title="`+=`(mself: PyByteArray; other: BytesLike)">`+=`(mself: PyByteArray; other: BytesLike)</a></li>
+  <li><a class="reference" href="#%2B%3D%2C%2CBytesLike" title="`+=`(mself; other: BytesLike)">`+=`(mself; other: BytesLike)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section"><
@@ -92,23 +91,23 @@
 </ul>
 <ul class="simple nested-toc-section">==
   <li><a class="reference" href="#%3D%3D%2C%2CPyByteArray" title="`==`(self: PyByteArray; other: PyByteArray): bool">`==`(self: PyByteArray; other: PyByteArray): bool</a></li>
-<li><a class="reference" href="#%3D%3D%2C%2CPyBytes_2" title="`==`(self: PyByteArray; other: PyBytes): bool">`==`(self: PyByteArray; other: PyBytes): bool</a></li>
+<li><a class="reference" href="#%3D%3D%2C%2CPyBytes" title="`==`(self: PyByteArray; other: PyBytes): bool">`==`(self: PyByteArray; other: PyBytes): bool</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">[]
-  <li><a class="reference" href="#%5B%5D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D_2" title="`[]`(self: PyByteArray; i: HSlice[int, BackwardsIndex]): PyByteArray">`[]`(self: PyByteArray; i: HSlice[int, BackwardsIndex]): PyByteArray</a></li>
-<li><a class="reference" href="#%5B%5D%2C%2CSlice%5Bint%5D_2" title="`[]`(self: PyByteArray; i: Slice[int]): PyByteArray">`[]`(self: PyByteArray; i: Slice[int]): PyByteArray</a></li>
+  <li><a class="reference" href="#%5B%5D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D" title="`[]`(self: PyByteArray; i: HSlice[int, BackwardsIndex]): PyByteArray">`[]`(self: PyByteArray; i: HSlice[int, BackwardsIndex]): PyByteArray</a></li>
+<li><a class="reference" href="#%5B%5D%2C%2CSlice%5Bint%5D" title="`[]`(self: PyByteArray; i: Slice[int]): PyByteArray">`[]`(self: PyByteArray; i: Slice[int]): PyByteArray</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">[]=
   <li><a class="reference" href="#%5B%5D%3D%2CPyByteArray%2CSlice%5Bint%5D%2CSequence%5Bint%5D" title="`[]=`(ms: var PyByteArray; indices: Slice[int]; o: Sequence[int])">`[]=`(ms: var PyByteArray; indices: Slice[int]; o: Sequence[int])</a></li>
-<li><a class="reference" href="#%5B%5D%3D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D%2CBytesLike" title="`[]=`(mself: PyByteArray; i: HSlice[int, BackwardsIndex]; val: BytesLike)">`[]=`(mself: PyByteArray; i: HSlice[int, BackwardsIndex]; val: BytesLike)</a></li>
-<li><a class="reference" href="#%5B%5D%3D%2C%2Cint%2Cint" title="`[]=`(mself: PyByteArray; i: int; val: int)">`[]=`(mself: PyByteArray; i: int; val: int)</a></li>
-<li><a class="reference" href="#%5B%5D%3D%2C%2CSlice%5Bint%5D%2CBytesLike" title="`[]=`(mself: PyByteArray; i: Slice[int]; val: BytesLike)">`[]=`(mself: PyByteArray; i: Slice[int]; val: BytesLike)</a></li>
+<li><a class="reference" href="#%5B%5D%3D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D%2CBytesLike" title="`[]=`(mself; i: HSlice[int, BackwardsIndex]; val: BytesLike)">`[]=`(mself; i: HSlice[int, BackwardsIndex]; val: BytesLike)</a></li>
+<li><a class="reference" href="#%5B%5D%3D%2C%2Cint%2Cint" title="`[]=`(mself; i: int; val: int)">`[]=`(mself; i: int; val: int)</a></li>
+<li><a class="reference" href="#%5B%5D%3D%2C%2CSlice%5Bint%5D%2CBytesLike" title="`[]=`(mself; i: Slice[int]; val: BytesLike)">`[]=`(mself; i: Slice[int]; val: BytesLike)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">append
-  <li><a class="reference" href="#append%2C%2Cint" title="append(mself: PyByteArray; val: int)">append(mself: PyByteArray; val: int)</a></li>
+  <li><a class="reference" href="#append%2C%2Cint" title="append(mself; val: int)">append(mself; val: int)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">bytearray
@@ -120,60 +119,42 @@
 <li><a class="reference" href="#bytearray%2Cstring" title="bytearray(s: string): PyByteArray">bytearray(s: string): PyByteArray</a></li>
 
 </ul>
-<ul class="simple nested-toc-section">bytes
-  <li><a class="reference" href="#bytes%2CsinkPyByteArray" title="bytes(self: sink PyByteArray): PyBytes">bytes(self: sink PyByteArray): PyBytes</a></li>
-
-</ul>
 <ul class="simple nested-toc-section">clear
-  <li><a class="reference" href="#clear" title="clear(mself: PyByteArray)">clear(mself: PyByteArray)</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">copy
-  <li><a class="reference" href="#copy" title="copy(self: PyByteArray): PyByteArray">copy(self: PyByteArray): PyByteArray</a></li>
+  <li><a class="reference" href="#clear" title="clear(mself)">clear(mself)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">delitem
   <li><a class="reference" href="#delitem%2CPyByteArray%2CPySlice" title="delitem(ms: var PyByteArray; indices: PySlice)">delitem(ms: var PyByteArray; indices: PySlice)</a></li>
 <li><a class="reference" href="#delitem%2CPyByteArray%2CSlice%5Bint%5D" title="delitem(ms: var PyByteArray; indices: Slice[int])">delitem(ms: var PyByteArray; indices: Slice[int])</a></li>
-<li><a class="reference" href="#delitem%2C%2Cint" title="delitem(mself: PyByteArray; i: int)">delitem(mself: PyByteArray; i: int)</a></li>
+<li><a class="reference" href="#delitem%2C%2Cint" title="delitem(mself; i: int)">delitem(mself; i: int)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">extend
-  <li><a class="reference" href="#extend%2C%2CBytesLike" title="extend(mself: PyByteArray; other: BytesLike)">extend(mself: PyByteArray; other: BytesLike)</a></li>
+  <li><a class="reference" href="#extend%2C%2CBytesLike" title="extend(mself; other: BytesLike)">extend(mself; other: BytesLike)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">getChar
-  <li><a class="reference" href="#getChar%2C%2CNatural_2" title="getChar(self: PyByteArray; i: Natural): char">getChar(self: PyByteArray; i: Natural): char</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">getCharPtr
-  <li><a class="reference" href="#getCharPtr%2C%2C_2" title="getCharPtr(self: PyByteArray; i: Natural | Natural): ptr char">getCharPtr(self: PyByteArray; i: Natural | Natural): ptr char</a></li>
+  <li><a class="reference" href="#getChar%2C%2CNatural" title="getChar(self: PyByteArray; i: Natural): char">getChar(self: PyByteArray; i: Natural): char</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">insert
-  <li><a class="reference" href="#insert%2C%2Cint%2Cint" title="insert(mself: PyByteArray; i: int; val: int)">insert(mself: PyByteArray; i: int; val: int)</a></li>
+  <li><a class="reference" href="#insert%2C%2Cint%2Cint" title="insert(mself; i: int; val: int)">insert(mself; i: int; val: int)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">len
-  <li><a class="reference" href="#len_2" title="len(self: PyByteArray): int">len(self: PyByteArray): int</a></li>
-
-</ul>
-<ul class="simple nested-toc-section">newPyByteArray
-  <li><a class="reference" href="#newPyByteArray" title="newPyByteArray(): PyByteArray">newPyByteArray(): PyByteArray</a></li>
-<li><a class="reference" href="#newPyByteArray%2Cint" title="newPyByteArray(len: int): PyByteArray">newPyByteArray(len: int): PyByteArray</a></li>
-<li><a class="reference" href="#newPyByteArray%2Csinkstring" title="newPyByteArray(s: sink string): PyByteArray">newPyByteArray(s: sink string): PyByteArray</a></li>
+  <li><a class="reference" href="#len" title="len(self: PyByteArray): int">len(self: PyByteArray): int</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">pop
-  <li><a class="reference" href="#pop" title="pop(mself: PyByteArray): int">pop(mself: PyByteArray): int</a></li>
+  <li><a class="reference" href="#pop" title="pop(mself): int">pop(mself): int</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">remove
-  <li><a class="reference" href="#remove%2C%2Cint" title="remove(mself: PyByteArray; val: int)">remove(mself: PyByteArray; val: int)</a></li>
+  <li><a class="reference" href="#remove%2C%2Cint" title="remove(mself; val: int)">remove(mself; val: int)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">reverse
-  <li><a class="reference" href="#reverse" title="reverse(mself: PyByteArray)">reverse(mself: PyByteArray)</a></li>
+  <li><a class="reference" href="#reverse" title="reverse(mself)">reverse(mself)</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">toNimString
@@ -190,23 +171,11 @@
     <summary><a class="reference reference-toplevel" href="#15" id="65">Iterators</a></summary>
     <ul class="simple simple-toc-section">
       <ul class="simple nested-toc-section">chars
-  <li><a class="reference" href="#chars.i_2" title="chars(self: PyByteArray): char">chars(self: PyByteArray): char</a></li>
+  <li><a class="reference" href="#chars.i" title="chars(self: PyByteArray): char">chars(self: PyByteArray): char</a></li>
 
 </ul>
 <ul class="simple nested-toc-section">items
-  <li><a class="reference" href="#items.i_2" title="items(self: PyByteArray): int">items(self: PyByteArray): int</a></li>
-
-</ul>
-
-    </ul>
-  </details>
-</li>
-<li>
-  <details open>
-    <summary><a class="reference reference-toplevel" href="#16" id="66">Converters</a></summary>
-    <ul class="simple simple-toc-section">
-      <ul class="simple nested-toc-section">toPyBytes
-  <li><a class="reference" href="#toPyBytes.c" title="toPyBytes(self: PyByteArray): PyBytes">toPyBytes(self: PyByteArray): PyBytes</a></li>
+  <li><a class="reference" href="#items.i" title="items(self: PyByteArray): int">items(self: PyByteArray): int</a></li>
 
 </ul>
 
@@ -225,555 +194,376 @@
     </ul>
   </details>
 </li>
-<li>
-  <a class="reference reference-toplevel" href="#19" id="69">Exports</a>
-</li>
 
 </ul>
 
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
     <div id="tocRoot"></div>
     
     <p class="module-desc"></p>
     <div class="section" id="6">
   <h1><a class="toc-backref" href="#6">Imports</a></h1>
   <dl class="item">
-    <a class="reference external" href="pybytes.html">pybytes</a>, <a class="reference external" href="collections_abc.html">collections_abc</a>, <a class="reference external" href="mutSeqSliceOp.html">mutSeqSliceOp</a>, <a class="reference external" href="stringlib/percent_format.html">stringlib/percent_format</a>, <a class="reference external" href="nimpatch/castChar.html">nimpatch/castChar</a>
-  </dl>
-</div>
-<div class="section" id="7">
-  <h1><a class="toc-backref" href="#7">Types</a></h1>
-  <dl class="item">
-    <div id="BytesLike">
-  <dt><pre><a href="pybytearray.html#BytesLike"><span class="Identifier">BytesLike</span></a> <span class="Other">=</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> <span class="Operator">|</span> <a href="pybytes/bytesimpl.html#PyBytes"><span class="Identifier">PyBytes</span></a></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L13" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L13" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="PyByteArray">
-  <dt><pre><a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> <span class="Other">=</span> <span class="Keyword">ref</span> <span class="Keyword">object</span></pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L11" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L11" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
+    <a class="reference external" href="pybytes.html">pybytes</a>, <a class="reference external" href="collections_abc.html">collections_abc</a>, <a class="reference external" href="mutSeqSliceOp.html">mutSeqSliceOp</a>
   </dl>
 </div>
 <div class="section" id="12">
   <h1><a class="toc-backref" href="#12">Procs</a></h1>
   <dl class="item">
     <div id="$-procs-all">
-  <div id="$_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#%24_2"><span class="Identifier">`$`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <div id="$">
+  <dt><pre><span class="Keyword">func</span> <a href="#%24"><span class="Identifier">`$`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L46" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L46" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="*=-procs-all">
   <div id="*=,,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#%2A%3D%2C%2Cint"><span class="Identifier">`*=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">n</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#%2A%3D%2C%2Cint"><span class="Identifier">`*=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">n</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     <p>bytearray.__imul__</p>
 <p>Python: if n &lt; 1: self.clear()</p>
 
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L148" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L148" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="+=-procs-all">
   <div id="+=,,BytesLike">
-  <dt><pre><span class="Keyword">func</span> <a href="#%2B%3D%2C%2CBytesLike"><span class="Identifier">`+=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytearray.html#BytesLike"><span class="Identifier">BytesLike</span></a><span class="Other">)</span></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#%2B%3D%2C%2CBytesLike"><span class="Identifier">`+=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">BytesLike</span><span class="Other">)</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L120" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L120" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="&lt;-procs-all">
   <div id="<,,PyByteArray">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3C%2C%2CPyByteArray"><span class="Identifier">`&lt;`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#%3C%2C%2CPyByteArray"><span class="Identifier">`&lt;`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L44" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L44" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="<,,PyBytes">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3C%2C%2CPyBytes"><span class="Identifier">`&lt;`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytes/bytesimpl.html#PyBytes"><span class="Identifier">PyBytes</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#%3C%2C%2CPyBytes"><span class="Identifier">`&lt;`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">PyBytes</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L39" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L39" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="&lt;=-procs-all">
   <div id="<=,,PyByteArray">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3C%3D%2C%2CPyByteArray"><span class="Identifier">`&lt;=`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#%3C%3D%2C%2CPyByteArray"><span class="Identifier">`&lt;=`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L43" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L43" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="<=,,PyBytes">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3C%3D%2C%2CPyBytes"><span class="Identifier">`&lt;=`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytes/bytesimpl.html#PyBytes"><span class="Identifier">PyBytes</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#%3C%3D%2C%2CPyBytes"><span class="Identifier">`&lt;=`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">PyBytes</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L39" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L39" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="==-procs-all">
   <div id="==,,PyByteArray">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3D%3D%2C%2CPyByteArray"><span class="Identifier">`==`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#%3D%3D%2C%2CPyByteArray"><span class="Identifier">`==`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L42" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L42" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
-<div id="==,,PyBytes_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#%3D%3D%2C%2CPyBytes_2"><span class="Identifier">`==`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytes/bytesimpl.html#PyBytes"><span class="Identifier">PyBytes</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+<div id="==,,PyBytes">
+  <dt><pre><span class="Keyword">func</span> <a href="#%3D%3D%2C%2CPyBytes"><span class="Identifier">`==`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">PyBytes</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L39" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L39" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="[]-procs-all">
-  <div id="[],,HSlice[int,BackwardsIndex]_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D_2"><span class="Identifier">`[]`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">HSlice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">,</span> <span class="Identifier">BackwardsIndex</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.
+  <div id="[],,HSlice[int,BackwardsIndex]">
+  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D"><span class="Identifier">`[]`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">HSlice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">,</span> <span class="Identifier">BackwardsIndex</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span> {.
     <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L105" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L105" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
-<div id="[],,Slice[int]_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%2C%2CSlice%5Bint%5D_2"><span class="Identifier">`[]`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+<div id="[],,Slice[int]">
+  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%2C%2CSlice%5Bint%5D"><span class="Identifier">`[]`</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     EXT. <tt class="docutils literal"><span class="pre"><span class="Identifier">s</span><span class="Punctuation">[</span><span class="FloatNumber">1.</span><span class="Operator">.</span><span class="DecNumber">2</span><span class="Punctuation">]</span></span></tt> means <tt class="docutils literal"><span class="pre"><span class="Identifier">s</span><span class="Punctuation">[</span><span class="DecNumber">1</span><span class="Punctuation">:</span><span class="DecNumber">3</span><span class="Punctuation">]</span></span></tt>, and the latter is not valid Nim code
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L98" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L98" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="[]=-procs-all">
   <div id="[]=,PyByteArray,Slice[int],Sequence[int]">
-  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2CPyByteArray%2CSlice%5Bint%5D%2CSequence%5Bint%5D"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">ms</span><span class="Other">:</span> <span class="Keyword">var</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">indices</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">;</span> <span class="Identifier">o</span><span class="Other">:</span> <a href="collections_abc/collections.html#Sequence"><span class="Identifier">Sequence</span></a><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2CPyByteArray%2CSlice%5Bint%5D%2CSequence%5Bint%5D"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">ms</span><span class="Other">:</span> <span class="Keyword">var</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">indices</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">;</span> <span class="Identifier">o</span><span class="Other">:</span> <span class="Identifier">Sequence</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L166" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L166" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="[]=,,HSlice[int,BackwardsIndex],BytesLike">
-  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D%2CBytesLike"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">HSlice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">,</span> <span class="Identifier">BackwardsIndex</span><span class="Other">]</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <a href="pybytearray.html#BytesLike"><span class="Identifier">BytesLike</span></a><span class="Other">)</span></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2C%2CHSlice%5Bint%2CBackwardsIndex%5D%2CBytesLike"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">HSlice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">,</span> <span class="Identifier">BackwardsIndex</span><span class="Other">]</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">BytesLike</span><span class="Other">)</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L115" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L115" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="[]=,,int,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2C%2Cint%2Cint"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2C%2Cint%2Cint"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L94" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L94" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="[]=,,Slice[int],BytesLike">
-  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2C%2CSlice%5Bint%5D%2CBytesLike"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <a href="pybytearray.html#BytesLike"><span class="Identifier">BytesLike</span></a><span class="Other">)</span></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#%5B%5D%3D%2C%2CSlice%5Bint%5D%2CBytesLike"><span class="Identifier">`[]=`</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">BytesLike</span><span class="Other">)</span></pre></dt>
   <dd>
     
     EXT. <tt class="docutils literal"><span class="pre"><span class="Identifier">s</span><span class="Punctuation">[</span><span class="FloatNumber">1.</span><span class="Operator">.</span><span class="DecNumber">2</span><span class="Punctuation">]</span></span></tt> means <tt class="docutils literal"><span class="pre"><span class="Identifier">s</span><span class="Punctuation">[</span><span class="DecNumber">1</span><span class="Punctuation">:</span><span class="DecNumber">3</span><span class="Punctuation">]</span></span></tt>, and the latter is not valid Nim code
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L108" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L108" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="append-procs-all">
   <div id="append,,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#append%2C%2Cint"><span class="Identifier">append</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#append%2C%2Cint"><span class="Identifier">append</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L118" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L118" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="bytearray-procs-all">
   <div id="bytearray">
-  <dt><pre><span class="Keyword">func</span> <a href="#bytearray"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#bytearray"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L52" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L52" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="bytearray,Iterable[char]">
-  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2CIterable%5Bchar%5D"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">it</span><span class="Other">:</span> <a href="collections_abc/iters.html#Iterable"><span class="Identifier">Iterable</span></a><span class="Other">[</span><span class="Identifier">char</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2CIterable%5Bchar%5D"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">it</span><span class="Other">:</span> <span class="Identifier">Iterable</span><span class="Other">[</span><span class="Identifier">char</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span></pre></dt>
   <dd>
     
     EXT.
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L61" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L61" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="bytearray,Iterable[int]">
-  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2CIterable%5Bint%5D"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">it</span><span class="Other">:</span> <a href="collections_abc/iters.html#Iterable"><span class="Identifier">Iterable</span></a><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2CIterable%5Bint%5D"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">it</span><span class="Other">:</span> <span class="Identifier">Iterable</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L67" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L67" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="bytearray,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2Cint"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">nbytes</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2Cint"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">nbytes</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L56" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L56" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="bytearray,BytesLike">
-  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2CBytesLike"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">o</span><span class="Other">:</span> <a href="pybytearray.html#BytesLike"><span class="Identifier">BytesLike</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2CBytesLike"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">o</span><span class="Other">:</span> <span class="Identifier">BytesLike</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L53" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L53" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="bytearray,string">
-  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2Cstring"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">s</span><span class="Other">:</span> <span class="Identifier">string</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#bytearray%2Cstring"><span class="Identifier">bytearray</span></a><span class="Other">(</span><span class="Identifier">s</span><span class="Other">:</span> <span class="Identifier">string</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L54" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L54" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="bytes-procs-all">
-  <div id="bytes,sinkPyByteArray">
-  <dt><pre><span class="Keyword">func</span> <a href="#bytes%2CsinkPyByteArray"><span class="Identifier">bytes</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">sink</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybytes/bytesimpl.html#PyBytes"><span class="Identifier">PyBytes</span></a> {.<span class="Identifier">inline</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
     
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L22" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L22" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 
 </div>
 <div id="clear-procs-all">
   <div id="clear">
-  <dt><pre><span class="Keyword">func</span> <a href="#clear"><span class="Identifier">clear</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#clear"><span class="Identifier">clear</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L146" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L146" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="copy-procs-all">
-  <div id="copy">
-  <dt><pre><span class="Keyword">func</span> <a href="#copy"><span class="Identifier">copy</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
     
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L123" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L123" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 
 </div>
 <div id="delitem-procs-all">
   <div id="delitem,PyByteArray,PySlice">
-  <dt><pre><span class="Keyword">func</span> <a href="#delitem%2CPyByteArray%2CPySlice"><span class="Identifier">delitem</span></a><span class="Other">(</span><span class="Identifier">ms</span><span class="Other">:</span> <span class="Keyword">var</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">indices</span><span class="Other">:</span> <a href="builtins/pyslice.html#PySlice"><span class="Identifier">PySlice</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#delitem%2CPyByteArray%2CPySlice"><span class="Identifier">delitem</span></a><span class="Other">(</span><span class="Identifier">ms</span><span class="Other">:</span> <span class="Keyword">var</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">indices</span><span class="Other">:</span> <span class="Identifier">PySlice</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L165" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L165" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="delitem,PyByteArray,Slice[int]">
-  <dt><pre><span class="Keyword">func</span> <a href="#delitem%2CPyByteArray%2CSlice%5Bint%5D"><span class="Identifier">delitem</span></a><span class="Other">(</span><span class="Identifier">ms</span><span class="Other">:</span> <span class="Keyword">var</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">indices</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#delitem%2CPyByteArray%2CSlice%5Bint%5D"><span class="Identifier">delitem</span></a><span class="Other">(</span><span class="Identifier">ms</span><span class="Other">:</span> <span class="Keyword">var</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">indices</span><span class="Other">:</span> <span class="Identifier">Slice</span><span class="Other">[</span><span class="Identifier">int</span><span class="Other">]</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/mutSeqSliceOp.nim#L13" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/mutSeqSliceOp.nim#L13" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="delitem,,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#delitem%2C%2Cint"><span class="Identifier">delitem</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#delitem%2C%2Cint"><span class="Identifier">delitem</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L142" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L142" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="extend-procs-all">
   <div id="extend,,BytesLike">
-  <dt><pre><span class="Keyword">func</span> <a href="#extend%2C%2CBytesLike"><span class="Identifier">extend</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <a href="pybytearray.html#BytesLike"><span class="Identifier">BytesLike</span></a><span class="Other">)</span></pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#extend%2C%2CBytesLike"><span class="Identifier">extend</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">other</span><span class="Other">:</span> <span class="Identifier">BytesLike</span><span class="Other">)</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L119" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L119" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="getChar-procs-all">
-  <div id="getChar,,Natural_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#getChar%2C%2CNatural_2"><span class="Identifier">getChar</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">Natural</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">char</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <div id="getChar,,Natural">
+  <dt><pre><span class="Keyword">func</span> <a href="#getChar%2C%2CNatural"><span class="Identifier">getChar</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">Natural</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">char</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L97" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L97" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="getCharPtr-procs-all">
-  <div id="getCharPtr,,_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#getCharPtr%2C%2C_2"><span class="Identifier">getCharPtr</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">Natural</span> <span class="Operator">|</span> <span class="Identifier">Natural</span><span class="Other">)</span><span class="Other">:</span> <span class="Keyword">ptr</span> <span class="Identifier">char</span></pre></dt>
-  <dd>
     
-    EXT. unstable. used by Lib/array <tt class="docutils literal"><span class="pre"><span class="Identifier">frombytes</span></span></tt> and <tt class="docutils literal"><span class="pre"><span class="Identifier">tobytes</span></span></tt>.
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L30" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L30" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 
 </div>
 <div id="insert-procs-all">
   <div id="insert,,int,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#insert%2C%2Cint%2Cint"><span class="Identifier">insert</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#insert%2C%2Cint%2Cint"><span class="Identifier">insert</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">i</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+                                       <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L127" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L127" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="len-procs-all">
-  <div id="len_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#len_2"><span class="Identifier">len</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <div id="len">
+  <dt><pre><span class="Keyword">func</span> <a href="#len"><span class="Identifier">len</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L81" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L81" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-<div id="newPyByteArray-procs-all">
-  <div id="newPyByteArray">
-  <dt><pre><span class="Keyword">func</span> <a href="#newPyByteArray"><span class="Identifier">newPyByteArray</span></a><span class="Other">(</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span class="Identifier">inline</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
     
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L18" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L18" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="newPyByteArray,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#newPyByteArray%2Cint"><span class="Identifier">newPyByteArray</span></a><span class="Other">(</span><span class="Identifier">len</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span class="Identifier">inline</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L20" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L20" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-<div id="newPyByteArray,sinkstring">
-  <dt><pre><span class="Keyword">func</span> <a href="#newPyByteArray%2Csinkstring"><span class="Identifier">newPyByteArray</span></a><span class="Other">(</span><span class="Identifier">s</span><span class="Other">:</span> <span class="Identifier">sink</span> <span class="Identifier">string</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a> {.<span class="Identifier">inline</span><span class="Other">,</span> <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
-    
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L19" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L19" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 
 </div>
 <div id="pop-procs-all">
   <div id="pop">
-  <dt><pre><span class="Keyword">func</span> <a href="#pop"><span class="Identifier">pop</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#pop"><span class="Identifier">pop</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L131" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L131" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="remove-procs-all">
   <div id="remove,,int">
-  <dt><pre><span class="Keyword">func</span> <a href="#remove%2C%2Cint"><span class="Identifier">remove</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#remove%2C%2Cint"><span class="Identifier">remove</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">;</span> <span class="Identifier">val</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">ValueError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L136" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L136" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="reverse-procs-all">
   <div id="reverse">
-  <dt><pre><span class="Keyword">func</span> <a href="#reverse"><span class="Identifier">reverse</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#reverse"><span class="Identifier">reverse</span></a><span class="Other">(</span><span class="Identifier">mself</span><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L160" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L160" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="toNimString-procs-all">
   <div id="toNimString,PyByteArray">
-  <dt><pre><span class="Keyword">func</span> <a href="#toNimString%2CPyByteArray"><span class="Identifier">toNimString</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">func</span> <a href="#toNimString%2CPyByteArray"><span class="Identifier">toNimString</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L47" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L47" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 <div id="toNimString,PyByteArray_2">
-  <dt><pre><span class="Keyword">func</span> <a href="#toNimString%2CPyByteArray_2"><span class="Identifier">toNimString</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Keyword">var</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Keyword">var</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+  <dt><pre><span class="Keyword">func</span> <a href="#toNimString%2CPyByteArray_2"><span class="Identifier">toNimString</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Keyword">var</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Keyword">var</span> <span class="Identifier">string</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
     <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L48" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L48" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
@@ -785,47 +575,23 @@
   <h1><a class="toc-backref" href="#15">Iterators</a></h1>
   <dl class="item">
     <div id="chars-iterators-all">
-  <div id="chars.i_2">
-  <dt><pre><span class="Keyword">iterator</span> <a href="#chars.i_2"><span class="Identifier">chars</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">char</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <div id="chars.i">
+  <dt><pre><span class="Keyword">iterator</span> <a href="#chars.i"><span class="Identifier">chars</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">char</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L73" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L73" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 <div id="items-iterators-all">
-  <div id="items.i_2">
-  <dt><pre><span class="Keyword">iterator</span> <a href="#items.i_2"><span class="Identifier">items</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <div id="items.i">
+  <dt><pre><span class="Keyword">iterator</span> <a href="#items.i"><span class="Identifier">items</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L77" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L77" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
-  </dd>
-</div>
-
-</div>
-
-  </dl>
-</div>
-<div class="section" id="16">
-  <h1><a class="toc-backref" href="#16">Converters</a></h1>
-  <dl class="item">
-    <div id="toPyBytes-converters-all">
-  <div id="toPyBytes.c">
-  <dt><pre><span class="Keyword">converter</span> <a href="#toPyBytes.c"><span class="Identifier">toPyBytes</span></a><span class="Other">(</span><span class="Identifier">self</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">)</span><span class="Other">:</span> <a href="pybytes/bytesimpl.html#PyBytes"><span class="Identifier">PyBytes</span></a> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
-  <dd>
     
-    
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L27" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L27" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
   </dd>
 </div>
 
@@ -838,24 +604,16 @@
   <dl class="item">
     <div id="%-macros-all">
   <div id="%.m,PyByteArray,untyped">
-  <dt><pre><span class="Keyword">macro</span> <a href="#%25.m%2CPyByteArray%2Cuntyped"><span class="Identifier">`%`</span></a><span class="Other">(</span><span class="Identifier">s</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a><span class="Other">;</span> <span class="Identifier">args</span><span class="Other">:</span> <span class="Identifier">untyped</span><span class="Other">)</span><span class="Other">:</span> <a href="pybytearray.html#PyByteArray"><span class="Identifier">PyByteArray</span></a></pre></dt>
+  <dt><pre><span class="Keyword">macro</span> <a href="#%25.m%2CPyByteArray%2Cuntyped"><span class="Identifier">`%`</span></a><span class="Other">(</span><span class="Identifier">s</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span><span class="Other">;</span> <span class="Identifier">args</span><span class="Other">:</span> <span class="Identifier">untyped</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">PyByteArray</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/nimpylib/nimpylib/tree/master/src/pylib/pybytearray.nim#L50" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/nimpylib/nimpylib/edit/devel/src/pylib/pybytearray.nim#L50" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
-
+    
   </dd>
 </div>
 
 </div>
 
-  </dl>
-</div>
-<div class="section" id="19">
-  <h1><a class="toc-backref" href="#19">Exports</a></h1>
-  <dl class="item">
-    <a href="pybytes/bytesmeth.html#endsWith,PyBytes,Tup"><span class="Identifier">endsWith</span></a>, <a href="pybytes/bytesprefix.html#b"><span class="Identifier">b</span></a>, <a href="pybytes/bytesprefix.html#b_2"><span class="Identifier">b</span></a>, <a href="pybytes/translate.html#maketrans,typedesc[PyBytes],PyBytes,PyBytes"><span class="Identifier">maketrans</span></a>, <a href="pybytes/bytesimpl.html#substr,,int,int"><span class="Identifier">substr</span></a>, <a href="pybytes/bytesimpl.html#PyBytes"><span class="Identifier">PyBytes</span></a>, <a href="pybytes/bytesmeth.html#rindex,PyBytes,int,int"><span class="Identifier">rindex</span></a>, <a href="pybytes/bytesimpl.html#==,,PyBytes"><span class="Identifier">==</span></a>, <a href="pybytes/bytesmeth.html#istitle,PyBytes"><span class="Identifier">istitle</span></a>, <a href="pybytes/hex.html#hex"><span class="Identifier">hex</span></a>, <a href="pybytes/bytesmeth.html#endsWith,PyBytes,Suf,int"><span class="Identifier">endsWith</span></a>, <a href="pybytes/bytesmeth.html#count,PyBytes,PyBytes"><span class="Identifier">count</span></a>, <a href="pybytes/bytesimpl.html#bytes"><span class="Identifier">bytes</span></a>, <a href="pybytes/bytesmeth.html#isupper,PyBytes"><span class="Identifier">isupper</span></a>, <a href="pybytes/bytesimpl.html#$"><span class="Identifier">$</span></a>, <a href="pybytes/hex.html#hex,,char"><span class="Identifier">hex</span></a>, <a href="pybytes/bytesimpl.html#+=,,PyBytes"><span class="Identifier">+=</span></a>, <a href="pybytes/bytesmeth.html#partition,PyBytes,PyBytes"><span class="Identifier">partition</span></a>, <a href="pybytes/bytesmeth.html#startsWith,PyBytes,Suf,int,int"><span class="Identifier">startsWith</span></a>, <a href="pybytes/bytesmeth.html#isascii,PyBytes"><span class="Identifier">isascii</span></a>, <a href="pybytes/bytesmeth.html#index,PyBytes,int,int"><span class="Identifier">index</span></a>, <a href="pybytes/bytesimpl.html#bytes,sinkstring"><span class="Identifier">bytes</span></a>, <a href="pybytes/bytesmeth.html#rjust,PyBytes,int,char"><span class="Identifier">rjust</span></a>, <a href="pybytes/bytesimpl.html#+=,,char"><span class="Identifier">+=</span></a>, <a href="pybytes/bytesbltins.html#ord,PyBytes"><span class="Identifier">ord</span></a>, <a href="pybytes/bytesmeth.html#endsWith,PyBytes,int"><span class="Identifier">endsWith</span></a>, <a href="pybytes/bytesimpl.html#substr,,int"><span class="Identifier">substr</span></a>, <a href="pybytes/bytesimpl.html#bytes_2"><span class="Identifier">bytes</span></a>, <a href="pybytes/bytesbltins.html#reversed,PyBytes"><span class="Identifier">reversed</span></a>, <a href="pybytes/bytesmeth.html#rpartition,PyBytes,PyBytes"><span class="Identifier">rpartition</span></a>, <a href="pybytes/bytesimpl.html#getCharPtr,,"><span class="Identifier">getCharPtr</span></a>, <a href="pybytes/bytesmeth.html#find,PyBytes,PyBytes,int"><span class="Identifier">find</span></a>, <a href="pybytes/bytesmeth.html#isspace,PyBytes"><span class="Identifier">isspace</span></a>, <a href="pybytes/bytesprefix.html#rb.t"><span class="Identifier">rb</span></a>, <a href="pybytes/bytesprefix.html#Br.t"><span class="Identifier">Br</span></a>, <a href="pybytes/bytesmeth.html#title,PyBytes"><span class="Identifier">title</span></a>, <a href="pybytes/bytesmeth.html#count,PyBytes,int,int"><span class="Identifier">count</span></a>, <a href="pybytes/split/split.html#split,PyBytes,,int"><span class="Identifier">split</span></a>, <a href="pybytes/bytesmeth.html#isdigit,PyBytes"><span class="Identifier">isdigit</span></a>, <a href="pybytes/bytesmeth.html#contains,PyBytes,int"><span class="Identifier">contains</span></a>, <a href="pybytes/bytesimpl.html#chars.i"><span class="Identifier">chars</span></a>, <a href="pybytes/bytesmeth.html#count,PyBytes,int,int,int"><span class="Identifier">count</span></a>, <a href="pybytes/bytesmeth.html#endsWith,PyBytes,Suf,int,int"><span class="Identifier">endsWith</span></a>, <a href="pybytes/bytesprefix.html#Rb.t_2"><span class="Identifier">Rb</span></a>, <a href="pybytes/bytesimpl.html#+,,string"><span class="Identifier">+</span></a>, <a href="pybytes/bytesmeth.html#isalpha,PyBytes"><span class="Identifier">isalpha</span></a>, <a href="pybytes/bytesmeth.html#*.t,int,PyBytes"><span class="Identifier">*</span></a>, <a href="pybytes/bytesimpl.html#bytes,openArray[]"><span class="Identifier">bytes</span></a>, <a href="pybytes/bytesmeth.html#rindex,PyBytes,PyBytes,int"><span class="Identifier">rindex</span></a>, <a href="pybytes/bytesmeth.html#center,PyBytes,int,char"><span class="Identifier">center</span></a>, <a href="pybytes/bytesimpl.html#@,PyBytes"><span class="Identifier">@</span></a>, <a href="pybytes/bytesmeth.html#startsWith,PyBytes,Suf,int"><span class="Identifier">startsWith</span></a>, <a href="pybytes/split/split.html#split,PyBytes,int"><span class="Identifier">split</span></a>, <a href="pybytes/bytesprefix.html#br"><span class="Identifier">br</span></a>, <a href="pybytes/bytesimpl.html#+,char,"><span class="Identifier">+</span></a>, <a href="pybytes/split/split.html#splitlines,PyBytes"><span class="Identifier">splitlines</span></a>, <a href="pybytes/bytesmeth.html#removeprefix,PyBytes,PyBytes"><span class="Identifier">removeprefix</span></a>, <a href="pybytes/bytesmeth.html#expandtabs,PyBytes,int"><span class="Identifier">expandtabs</span></a>, <a href="pybytes/split/splitlinesIter.html#splitlines.i,PyBytes"><span class="Identifier">splitlines</span></a>, <a href="pybytes/bytesmeth.html#replace,PyBytes,,,int"><span class="Identifier">replace</span></a>, <a href="pybytes/bytesimpl.html#not.t,PyBytes"><span class="Identifier">not</span></a>, <a href="pybytes/bytesmeth.html#islower,PyBytes"><span class="Identifier">islower</span></a>, <a href="pybytes/strip.html#rstrip,PyBytes"><span class="Identifier">rstrip</span></a>, <a href="pybytes/hex.html#hex,,"><span class="Identifier">hex</span></a>, <a href="pybytes/bytesmeth.html#casefold.t,PyBytes"><span class="Identifier">casefold</span></a>, <a href="pybytes/bytesimpl.html#toNimString.c"><span class="Identifier">toNimString</span></a>, <a href="pybytes/bytesimpl.html#+,,char"><span class="Identifier">+</span></a>, <a href="pybytes/bytesmeth.html#count,PyBytes,int"><span class="Identifier">count</span></a>, <a href="pybytes/bytesmeth.html#join,PyBytes,openArray[T]"><span class="Identifier">join</span></a>, <a href="pybytes/bytesbltins.html#repr,PyBytes"><span class="Identifier">repr</span></a>, <a href="pybytes/bytesmeth.html#upper,PyBytes"><span class="Identifier">upper</span></a>, <a href="pybytes/split/split.html#split.i,PyBytes,int"><span class="Identifier">split</span></a>, <a href="pybytes/bytesmeth.html#contains,PyBytes,PyBytes"><span class="Identifier">contains</span></a>, <a href="pybytes/strip.html#lstrip,PyBytes,PyBytes"><span class="Identifier">lstrip</span></a>, <a href="pybytes/bytesimpl.html#getChar,,Natural"><span class="Identifier">getChar</span></a>, <a href="pybytes/strip.html#strip,PyBytes,PyBytes"><span class="Identifier">strip</span></a>, <a href="pybytes/bytesmeth.html#rfind,PyBytes,int,int"><span class="Identifier">rfind</span></a>, <a href="pybytes/bytesimpl.html#bytes,int"><span class="Identifier">bytes</span></a>, <a href="pybytes/bytesmeth.html#ljust,PyBytes,int,PyBytes"><span class="Identifier">ljust</span></a>, <a href="pybytes/bytesmeth.html#find,PyBytes,int,int"><span class="Identifier">find</span></a>, <a href="pybytes/strip.html#strip,PyBytes"><span class="Identifier">strip</span></a>, <a href="pybytes/bytesimpl.html#hasChar,PyBytes,char"><span class="Identifier">hasChar</span></a>, <a href="pybytes/strip.html#rstrip,PyBytes,PyBytes"><span class="Identifier">rstrip</span></a>, <a href="pybytes/format_percent.html#%.m,PyBytes,untyped"><span class="Identifier">%</span></a>, <a href="pybytes/bytesimpl.html#+,,PyBytes"><span class="Identifier">+</span></a>, <a href="pybytes/strip.html#lstrip,PyBytes"><span class="Identifier">lstrip</span></a>, <a href="pybytes/bytesimpl.html#+=,,string"><span class="Identifier">+=</span></a>, <a href="pybytes/bytesmeth.html#zfill,PyBytes,int"><span class="Identifier">zfill</span></a>, <a href="pybytes/bytesmeth.html#rfind,PyBytes,PyBytes,int"><span class="Identifier">rfind</span></a>, <a href="pybytes/bytesmeth.html#startsWith,PyBytes,char"><span class="Identifier">startsWith</span></a>, <a href="pybytes/split/rsplit.html#rsplit,PyBytes,int"><span class="Identifier">rsplit</span></a>, <a href="pybytes/bytesmeth.html#capitalize,PyBytes"><span class="Identifier">capitalize</span></a>, <a href="pybytes/bytesimpl.html#or.t,PyBytes,PyBytes"><span class="Identifier">or</span></a>, <a href="pybytes/translate.html#translate,,NoneType,PyBytes"><span class="Identifier">translate</span></a>, <a href="pybytes/bytesimpl.html#byteLen"><span class="Identifier">byteLen</span></a>, <a href="pybytes/bytesmeth.html#index,PyBytes,PyBytes,int"><span class="Identifier">index</span></a>, <a href="pybytes/bytesimpl.html#items.i"><span class="Identifier">items</span></a>, <a href="pybytes/hex.html#hex,,,int"><span class="Identifier">hex</span></a>, <a href="pybytes/bytesmeth.html#count,PyBytes,PyBytes,int"><span class="Identifier">count</span></a>, <a href="pybytes/bytesmeth.html#startsWith,PyBytes,Tup"><span class="Identifier">startsWith</span></a>, <a href="pybytes/bytesmeth.html#startsWith,PyBytes,int"><span class="Identifier">startsWith</span></a>, <a href="pybytes/bytesmeth.html#endsWith,PyBytes,char"><span class="Identifier">endsWith</span></a>, <a href="pybytes/bytesimpl.html#bytes,Iterable[char]"><span class="Identifier">bytes</span></a>, <a href="pybytes/translate.html#translate,PyBytes,PyBytes,PyBytes"><span class="Identifier">translate</span></a>, <a href="pybytes/split/split.html#split.i,PyBytes,,int"><span class="Identifier">split</span></a>, <a href="pybytes/hex.html#fromhex,typedesc[PyBytes],PyStr"><span class="Identifier">fromhex</span></a>, <a href="pybytes/bytesimpl.html#len"><span class="Identifier">len</span></a>, <a href="pybytes/bytesimpl.html#bytes,Iterable[SomeInteger]"><span class="Identifier">bytes</span></a>, <a href="pybytes/bytesmeth.html#center,PyBytes,int,PyBytes"><span class="Identifier">center</span></a>, <a href="pybytes/split/rsplit.html#rsplit.i,PyBytes,int"><span class="Identifier">rsplit</span></a>, <a href="pybytes/bytesmeth.html#removesuffix,PyBytes,PyBytes"><span class="Identifier">removesuffix</span></a>, <a href="pybytes/bytesmeth.html#replace,PyBytes,,"><span class="Identifier">replace</span></a>, <a href="pybytes/bytesmeth.html#rjust,PyBytes,int,PyBytes"><span class="Identifier">rjust</span></a>, <a href="pybytes/split/rsplit.html#rsplit,PyBytes,,int"><span class="Identifier">rsplit</span></a>, <a href="pybytes/bytesimpl.html#[],,HSlice[int,BackwardsIndex]"><span class="Identifier">[]</span></a>, <a href="pybytes/bytesmeth.html#count,PyBytes,PyBytes,int,int"><span class="Identifier">count</span></a>, <a href="pybytes/bytesimpl.html#+,string,"><span class="Identifier">+</span></a>, <a href="pybytes/bytesmeth.html#ljust,PyBytes,int,char"><span class="Identifier">ljust</span></a>, <a href="pybytes/bytesmeth.html#lower,PyBytes"><span class="Identifier">lower</span></a>, <a href="pybytes/bytesimpl.html#[],,Slice[int]"><span class="Identifier">[]</span></a>, <a href="pybytes/bytesimpl.html#pybytes.t,T"><span class="Identifier">pybytes</span></a>, <a href="pybytes/translate.html#translate,PyBytes,PyBytes"><span class="Identifier">translate</span></a>, <a href="pybytes/bytesimpl.html#fspath"><span class="Identifier">fspath</span></a>, <a href="pybytes/bytesmeth.html#*.t,PyBytes,int"><span class="Identifier">*</span></a>, <a href="pybytes/bytesimpl.html#bytes,char"><span class="Identifier">bytes</span></a>, <a href="pybytes/bytesimpl.html#[],,int"><span class="Identifier">[]</span></a>
   </dl>
 </div>
 
@@ -865,7 +623,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2025-12-18 11:47:50 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-07 17:33:43 UTC</small>
       </div>
     </div>
   </div>
