@@ -26,6 +26,5 @@ jobs:
         homepage: https://docs.nimpylib.org
         proj-name: pylib
         deploy-dir: ${{ env.deploy-dir }}
-        nim-version: devel
         nimble-doc-cmd: |
           nimble testDoc --hints:off --warnings:off --index:on --project ${{ env.git-url-arg }} --outdir:${{ env.deploy-dir }} -d:homepage="${{ github.event.repository.homepage }}"
